@@ -1,0 +1,10 @@
+# 密碼和連線設定
+.env
+.my.cnf
+
+# Python 自動產生的檔案
+__pycache__/
+.venv/
+
+# Mac 自動產生的檔案
+.DS_Store
