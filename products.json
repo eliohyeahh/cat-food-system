@@ -1,0 +1,2832 @@
+[
+  {
+    "brand_name": "好味小姐",
+    "product_id": 1,
+    "brand_id": 1,
+    "product_name": "1+1益生菌半濕食主食罐 雞肉莓果",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 95.7,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 118.15,
+    "protein_pct": 13.1,
+    "fat_pct": 7.5,
+    "moisture_pct": 75.4,
+    "fiber_pct": null,
+    "ash_pct": 1.6,
+    "ingredients_text": "料理罐：雞湯、雞肉、雞肝、雞蛋、卵磷脂、酵母粉、菊苣纖維、碳酸鈣、綜合維生素礦物質、海帶、蔓越莓、左旋肉鹼｜營養粉：凍乾粉（雞肉、鰹魚）、離胺酸、牛磺酸、酵母維生素B群、麥芽糊精、益生菌（嗜酸乳桿菌、植物乳桿菌、菊苣纖維）",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/feline-complete-gravy-meal",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T10:08:19",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞蛋"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "卵磷脂"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "酵母粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "菊苣纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "蔓越莓"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 6,
+        "name_zh": "麥芽糊精"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 7,
+        "name_zh": "嗜酸乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 8,
+        "name_zh": "植物乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 9,
+        "name_zh": "菊苣纖維"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 2,
+    "brand_id": 1,
+    "product_name": "1+1益生菌半濕食主食罐 綜合海陸",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 94.6,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 116.79,
+    "protein_pct": 12.7,
+    "fat_pct": 7.7,
+    "moisture_pct": 76.1,
+    "fiber_pct": null,
+    "ash_pct": 1.6,
+    "ingredients_text": "料理罐：雞湯、雞肉、牛腱、鰹魚、鯛魚、雞肝、雞蛋、牛肝、卵磷脂、酵母粉、菊苣纖維、碳酸鈣、綜合維生素礦物質、海帶、左旋肉鹼｜營養粉：凍乾粉（雞肉、鰹魚）、離胺酸、牛磺酸、酵母維生素B群、麥芽糊精、益生菌（嗜酸乳桿菌、植物乳桿菌、菊苣纖維）",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/feline-complete-gravy-meal",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:03:22",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "牛腱"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "鯛魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞蛋"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "牛肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "卵磷脂"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "酵母粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "菊苣纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 6,
+        "name_zh": "麥芽糊精"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 7,
+        "name_zh": "嗜酸乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 8,
+        "name_zh": "植物乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 9,
+        "name_zh": "菊苣纖維"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 3,
+    "brand_id": 1,
+    "product_name": "1+1益生菌半濕食主食罐 綜合蝦貝",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 92.8,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 114.57,
+    "protein_pct": 12.3,
+    "fat_pct": 7.4,
+    "moisture_pct": 76.2,
+    "fiber_pct": null,
+    "ash_pct": 1.7,
+    "ingredients_text": "料理罐：雞湯、雞肉、鰹魚、雞肝、雞蛋、白蝦、干貝、卵磷脂、酵母粉、菊苣纖維、碳酸鈣、綜合維生素礦物質、海帶、左旋肉鹼｜營養粉：凍乾粉（雞肉、鰹魚）、離胺酸、牛磺酸、酵母維生素B群、麥芽糊精、益生菌（嗜酸乳桿菌、植物乳桿菌、菊苣纖維）",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/feline-complete-gravy-meal",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:16:08",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞蛋"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "白蝦"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "干貝"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "卵磷脂"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "酵母粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "菊苣纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 6,
+        "name_zh": "麥芽糊精"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 7,
+        "name_zh": "嗜酸乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 8,
+        "name_zh": "植物乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 9,
+        "name_zh": "菊苣纖維"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 4,
+    "brand_id": 1,
+    "product_name": "1+1益生菌半濕食主食罐 四種魚｜白肉",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 96.6,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 119.26,
+    "protein_pct": 12.2,
+    "fat_pct": 8.0,
+    "moisture_pct": 75.6,
+    "fiber_pct": null,
+    "ash_pct": 1.6,
+    "ingredients_text": "料理罐：雞湯、雞肉、扁鱈、鯛魚、雞肝、雞蛋、鱸魚、虱目魚、卵磷脂、酵母粉、菊苣纖維、碳酸鈣、綜合維生素礦物質、海帶、左旋肉鹼｜營養粉：凍乾粉（雞肉、鰹魚）、離胺酸、牛磺酸、酵母維生素B群、麥芽糊精、益生菌（嗜酸乳桿菌、植物乳桿菌、菊苣纖維）",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/feline-complete-gravy-meal",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:16:08",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "扁鱈"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "鯛魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞蛋"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "鱸魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "虱目魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "卵磷脂"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "酵母粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "菊苣纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 6,
+        "name_zh": "麥芽糊精"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 7,
+        "name_zh": "嗜酸乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 8,
+        "name_zh": "植物乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 9,
+        "name_zh": "菊苣纖維"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 6,
+    "brand_id": 1,
+    "product_name": "1+1滴雞精貓肉泥主食罐 野味火雞",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 96.3,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 118.89,
+    "protein_pct": 13.4,
+    "fat_pct": 8.0,
+    "moisture_pct": 76.0,
+    "fiber_pct": null,
+    "ash_pct": 1.4,
+    "ingredients_text": "料理罐：雞胸肉、水、雞胗、雞肝、雞心、火雞肉、雞蛋黃、滴雞精、碳酸鈣、魚油、海帶、牛磺酸、碘鹽、洋車前子、綜合維生素礦物質｜營養粉：凍乾粉（雞肉、鰹魚）、酵母維生素B群、N-乙醯葡萄糖胺、幾丁聚醣、離胺酸、麥芽糊精、益生菌（嗜酸乳桿菌、植物乳桿菌）、碳酸鈣",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/feline-complete-balanced-meal-2024",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:21:58",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞胸肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "雞胗"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "火雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞蛋黃"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "滴雞精"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "N-乙醯葡萄糖胺"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "幾丁聚醣"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 6,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 7,
+        "name_zh": "麥芽糊精"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 8,
+        "name_zh": "嗜酸乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 9,
+        "name_zh": "植物乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 10,
+        "name_zh": "碳酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 7,
+    "brand_id": 1,
+    "product_name": "1+1滴雞精貓肉泥主食罐 香嫩鴨胸",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 92.5,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 114.2,
+    "protein_pct": 14.6,
+    "fat_pct": 7.4,
+    "moisture_pct": 76.6,
+    "fiber_pct": null,
+    "ash_pct": 1.3,
+    "ingredients_text": "料理罐：雞胸肉、水、櫻桃鴨胸、雞胗、雞肝、雞心、雞蛋黃、滴雞精、碳酸鈣、魚油、海帶、牛磺酸、碘鹽、洋車前子、綜合維生素礦物質｜營養粉：凍乾粉（雞肉、鰹魚）、酵母維生素B群、N-乙醯葡萄糖胺、幾丁聚醣、離胺酸、麥芽糊精、益生菌（嗜酸乳桿菌、植物乳桿菌）、碳酸鈣",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/feline-complete-balanced-meal-2024",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:21:58",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞胸肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "櫻桃鴨胸"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞胗"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞蛋黃"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "滴雞精"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "N-乙醯葡萄糖胺"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "幾丁聚醣"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 6,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 7,
+        "name_zh": "麥芽糊精"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 8,
+        "name_zh": "嗜酸乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 9,
+        "name_zh": "植物乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 10,
+        "name_zh": "碳酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 8,
+    "brand_id": 1,
+    "product_name": "1+1滴雞精貓肉泥主食罐 白蝦干貝",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 97.8,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 120.74,
+    "protein_pct": 14.6,
+    "fat_pct": 7.6,
+    "moisture_pct": 74.8,
+    "fiber_pct": null,
+    "ash_pct": 1.5,
+    "ingredients_text": "料理罐：鰹魚、水、雞胸肉、雞胗、雞肝、雞心、蝦仁、干貝、雞蛋黃、柴魚粉、滴雞精、碳酸鈣、魚油、海帶、牛磺酸、碘鹽、洋車前子、綜合維生素礦物質｜營養粉：凍乾粉（雞肉、鰹魚）、酵母維生素B群、N-乙醯葡萄糖胺、幾丁聚醣、離胺酸、麥芽糊精、益生菌（嗜酸乳桿菌、植物乳桿菌）、碳酸鈣",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/feline-complete-balanced-meal-2024",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:21:58",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "雞胸肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞胗"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "蝦仁"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "干貝"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "雞蛋黃"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "柴魚粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "滴雞精"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "N-乙醯葡萄糖胺"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "幾丁聚醣"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 6,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 7,
+        "name_zh": "麥芽糊精"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 8,
+        "name_zh": "嗜酸乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 9,
+        "name_zh": "植物乳桿菌"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 10,
+        "name_zh": "碳酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 9,
+    "brand_id": 1,
+    "product_name": "1+1貓奶粉幼母貓主食罐 厚奶燉雞",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 105.5,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 130.25,
+    "protein_pct": 14.2,
+    "fat_pct": 8.6,
+    "moisture_pct": 73.1,
+    "fiber_pct": null,
+    "ash_pct": 2.1,
+    "ingredients_text": "料理罐：雞胸肉、水、鰹魚、雞胗、雞肝、雞蛋黃、雞心、碳酸鈣、磷酸氫鈣、貓專用奶粉、酵母粉、海帶、碘鹽、牛磺酸、綜合維生素礦物質、鮭魚油、洋車前子、魚鱗膠原蛋白、離胺酸、貓薄荷｜營養粉：凍乾粉（雞肉、鰹魚）、牛奶鈣、酵母維生素B群、麥芽糊精",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/kittensmom-balanced-meal-2024",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:27:12",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞胸肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞胗"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞蛋黃"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "磷酸氫鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "貓專用奶粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "酵母粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "鮭魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "魚鱗膠原蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "貓薄荷"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "牛奶鈣"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "麥芽糊精"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 10,
+    "brand_id": 1,
+    "product_name": "1+1貓奶粉幼母貓主食罐 厚奶虱目魚",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 102.1,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 126.05,
+    "protein_pct": 14.2,
+    "fat_pct": 8.1,
+    "moisture_pct": 73.6,
+    "fiber_pct": null,
+    "ash_pct": 2.1,
+    "ingredients_text": "料理罐：雞胸肉、水、虱目魚柳、鰹魚、雞胗、雞肝、雞蛋黃、雞心、碳酸鈣、磷酸氫鈣、貓專用奶粉、酵母粉、海帶、碘鹽、牛磺酸、綜合維生素礦物質、鮭魚油、洋車前子、魚鱗膠原蛋白、離胺酸、貓薄荷｜營養粉：凍乾粉（雞肉、鰹魚）、牛奶鈣、酵母維生素B群、麥芽糊精",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/kittensmom-balanced-meal-2024",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:27:12",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞胸肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "虱目魚柳"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞胗"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞蛋黃"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "磷酸氫鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "貓專用奶粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "酵母粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "鮭魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "魚鱗膠原蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "貓薄荷"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "牛奶鈣"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "麥芽糊精"
+      }
+    ]
+  },
+  {
+    "brand_name": "好味小姐",
+    "product_id": 11,
+    "brand_id": 1,
+    "product_name": "1+1貓奶粉幼母貓主食罐 厚奶鱸魚",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 104.0,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 81.0,
+    "kcal_per_100g": 128.4,
+    "protein_pct": 13.7,
+    "fat_pct": 8.5,
+    "moisture_pct": 73.5,
+    "fiber_pct": null,
+    "ash_pct": 2.1,
+    "ingredients_text": "料理罐：雞胸肉、水、鱸魚、鰹魚、雞胗、雞肝、雞蛋黃、雞心、碳酸鈣、磷酸氫鈣、貓專用奶粉、酵母粉、海帶、碘鹽、牛磺酸、綜合維生素礦物質、鮭魚油、洋車前子、魚鱗膠原蛋白、離胺酸、貓薄荷｜營養粉：凍乾粉（雞肉、鰹魚）、牛奶鈣、酵母維生素B群、麥芽糊精",
+    "completeness_claim": null,
+    "source_url": "https://www.ladyflavor.com/products/kittensmom-balanced-meal-2024",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T14:27:12",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞胸肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "鱸魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞胗"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞蛋黃"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "磷酸氫鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "貓專用奶粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "酵母粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "海帶"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "綜合維生素礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "鮭魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "魚鱗膠原蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "貓薄荷"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 2,
+        "name_zh": "鰹魚"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 3,
+        "name_zh": "牛奶鈣"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 4,
+        "name_zh": "酵母維生素B群"
+      },
+      {
+        "component": "supplement",
+        "sort_order": 5,
+        "name_zh": "麥芽糊精"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 12,
+    "brand_id": 5,
+    "product_name": "K36W 幼貓主食濕糧",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 95.24,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 85.0,
+    "kcal_per_100g": 95.24,
+    "protein_pct": 12.0,
+    "fat_pct": 4.0,
+    "moisture_pct": 78.2,
+    "fiber_pct": 0.7,
+    "ash_pct": 1.7,
+    "ingredients_text": "肉及相關產品、植物蛋白萃取物、穀物、奶類及相關產品、礦物質、油脂、酵母",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "肉及相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "植物蛋白萃取物"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "穀物"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "奶類及相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "油脂"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "酵母"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 13,
+    "brand_id": 5,
+    "product_name": "IH34W 有效化毛貓主食濕糧",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 77.88,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 85.0,
+    "kcal_per_100g": 77.88,
+    "protein_pct": 11.0,
+    "fat_pct": 2.7,
+    "moisture_pct": 81.1,
+    "fiber_pct": 0.7,
+    "ash_pct": 1.8,
+    "ingredients_text": "肉及相關產品、魚及魚肉相關產品、植物蛋白萃取、穀物、礦物質、蔬菜纖維、酵母",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "肉及相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "魚及魚肉相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "植物蛋白萃取物"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "穀物"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "酵母"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 14,
+    "brand_id": 5,
+    "product_name": "UC33W 泌尿道保健貓主食濕糧",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 76.68,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 85.0,
+    "kcal_per_100g": 76.68,
+    "protein_pct": 9.2,
+    "fat_pct": 3.0,
+    "moisture_pct": 81.7,
+    "fiber_pct": 0.7,
+    "ash_pct": 1.6,
+    "ingredients_text": "肉及相關產品、穀物、礦物質、蔬菜纖維、酵母",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "肉及相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "穀物"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "酵母"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 15,
+    "brand_id": 5,
+    "product_name": "S33W 腸胃保健貓主食濕糧",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 84.95,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 85.0,
+    "kcal_per_100g": 84.95,
+    "protein_pct": 9.5,
+    "fat_pct": 3.5,
+    "moisture_pct": 80.0,
+    "fiber_pct": 0.7,
+    "ash_pct": 1.7,
+    "ingredients_text": "肉及相關產品、穀物、礦物質、蔬菜纖維、植物蛋白萃取、酵母",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "肉及相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "穀物"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "植物蛋白萃取物"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "酵母"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 16,
+    "brand_id": 5,
+    "product_name": "L40W 體重控制貓主食濕糧",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 69.38,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 85.0,
+    "kcal_per_100g": 69.38,
+    "protein_pct": 10.0,
+    "fat_pct": 2.1,
+    "moisture_pct": 82.0,
+    "fiber_pct": 1.2,
+    "ash_pct": 1.7,
+    "ingredients_text": "肉及相關產品、穀物、蔬菜纖維、礦物質、植物蛋白萃取、酵母",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "肉及相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "穀物"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "植物蛋白萃取物"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "酵母"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 17,
+    "brand_id": 5,
+    "product_name": "F32 理想體態成貓",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 383.92,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 383.92,
+    "protein_pct": 32.0,
+    "fat_pct": 15.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 4.3,
+    "ash_pct": 7.6,
+    "ingredients_text": "脫水家禽蛋白、米、植物分離蛋白*、小麥、玉米、動物脂肪、小麥麵粉、水解動物蛋白、蔬菜纖維、礦物質、酵母及酵母提取物、玉米麩質、甜菜漿、大豆油、魚油、洋車前子及殼、水解酵母（甘露寡糖來源）、金盞花",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "脫水家禽蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "植物分離蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "小麥麵粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "水解動物蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "酵母及酵母提取物"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "水解酵母"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "金盞花"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 18,
+    "brand_id": 5,
+    "product_name": "IN27 室內成貓",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 374.35,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 374.35,
+    "protein_pct": 27.0,
+    "fat_pct": 13.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 3.8,
+    "ash_pct": 7.6,
+    "ingredients_text": "小麥、米、植物分離蛋白*、脫水家禽蛋白、玉米、動物脂肪、水解動物蛋白、小麥麵粉、蔬菜纖維、礦物質、甜菜漿、大豆油、酵母及酵母提取物、魚油、果寡糖、洋車前子及殼(0.5%)",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "植物分離蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "脫水家禽蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解動物蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "小麥麵粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "酵母及酵母提取物"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "洋車前子"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 19,
+    "brand_id": 5,
+    "product_name": "IN+7 室內熟齡貓",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 375.85,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 375.85,
+    "protein_pct": 27.0,
+    "fat_pct": 13.0,
+    "moisture_pct": 5.9,
+    "fiber_pct": 3.6,
+    "ash_pct": 7.0,
+    "ingredients_text": "玉米、脫水家禽蛋白、小麥、小麥麩質*、大麥、玉米粉、水解動物蛋白、玉米麩質、動物脂肪、蔬菜纖維、甜菜漿、礦物質、大豆油、酵母產品、魚油、洋車前子及殼、果寡糖、水解甲殼類（葡萄糖胺來源）、金盞花、水解軟骨（軟骨素來源）",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "脫水家禽蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "大麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "玉米粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解動物蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "酵母產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "水解甲殼類"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "金盞花"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "水解軟骨"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 20,
+    "brand_id": 5,
+    "product_name": "L40 體重控制成貓",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 338.22,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 338.22,
+    "protein_pct": 36.0,
+    "fat_pct": 10.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 10.3,
+    "ash_pct": 7.5,
+    "ingredients_text": "脫水禽肉蛋白、蔬菜纖維、玉米、小麥麩質*、玉米麩質、小麥麵粉、水解家禽蛋白、小麥、米、動物脂肪、礦物質、甜菜漿、酵母產品、魚油、洋車前子殼及籽(0.5%)、大豆油",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "脫水禽肉蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "小麥麵粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解家禽蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "酵母產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "大豆油"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 21,
+    "brand_id": 5,
+    "product_name": "O30 潔牙保健成貓",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 371.29,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 371.29,
+    "protein_pct": 30.0,
+    "fat_pct": 15.0,
+    "moisture_pct": 8.0,
+    "fiber_pct": 5.2,
+    "ash_pct": 7.1,
+    "ingredients_text": "脫水禽肉蛋白、米、玉米、動物脂肪、小麥麩質*、蔬菜纖維、水解家禽蛋白、小麥、小麥麵粉、玉米粉、玉米麩質、礦物質(含三磷酸五鈉 (0.2%))、甜菜漿、魚油、大豆油、果寡糖、洋車前子殼及籽",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "脫水禽肉蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解家禽蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "小麥麵粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "玉米粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "洋車前子"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 22,
+    "brand_id": 5,
+    "product_name": "HS33 亮毛護膚成貓",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 415.27,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 415.27,
+    "protein_pct": 33.0,
+    "fat_pct": 22.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 5.0,
+    "ash_pct": 6.7,
+    "ingredients_text": "脫水禽肉蛋白、動物脂肪、米、小麥麩質*、蔬菜纖維、玉米麩質、玉米、小麥麵粉、水解家禽蛋白、小麥、酵母產品、礦物質、甜菜漿、大豆油、魚油、琉璃苣油",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "脫水禽肉蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "小麥麵粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "水解家禽蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "酵母產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "琉璃苣油"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 23,
+    "brand_id": 5,
+    "product_name": "IH34 有效化毛成貓",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 375.2,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 375.2,
+    "protein_pct": 34.0,
+    "fat_pct": 15.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 6.9,
+    "ash_pct": 7.0,
+    "ingredients_text": "脫水禽肉蛋白、玉米、蔬菜纖維、米、小麥麩質*、動物脂肪、玉米麩質、水解家禽蛋白、小麥、小麥麵粉、甜菜漿、礦物質、酵母產品、大豆油、魚油、洋車前子殼及籽(0.5%)、果寡糖",
+    "completeness_claim": null,
+    "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:38:45",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "脫水禽肉蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "水解家禽蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "小麥麵粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "酵母產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "果寡糖"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 27,
+    "brand_id": 5,
+    "product_name": "MFLC34 貓泌尿道+舒緩緊張專用配方",
+    "food_type": "dry",
+    "prescription_type": "泌尿道",
+    "original_kcal_value": 356.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 356.0,
+    "protein_pct": 34.0,
+    "fat_pct": 11.0,
+    "moisture_pct": 5.6,
+    "fiber_pct": 5.6,
+    "ash_pct": 9.1,
+    "ingredients_text": "脫水禽肉蛋白、米、小麥麩質、玉米、小麥、水解動物蛋白、植物纖維、玉米麩質、礦物質、菊苣漿、動物脂肪、魚油、洋車前子(殼與籽)、大豆油、果寡糖、水解牛奶蛋白、金盞花｜添加劑：抗氧化劑",
+    "completeness_claim": null,
+    "source_url": "皇家獸醫推薦營養配方手冊（動物醫院拍攝的照片）；灰分來自皇家官網；水分為推算值：100 減去蛋白質、脂肪、纖維、碳水、灰分",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:39:06",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "脫水禽肉蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "水解動物蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "植物纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "菊苣漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "水解牛奶蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "金盞花"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 28,
+    "brand_id": 5,
+    "product_name": "BC34W 離乳貓與母貓主食濕糧",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 193.0,
+    "original_kcal_unit": "kcal/can",
+    "can_weight_g": 195.0,
+    "kcal_per_100g": 98.97,
+    "protein_pct": 10.5,
+    "fat_pct": 5.5,
+    "moisture_pct": 78.7,
+    "fiber_pct": 0.8,
+    "ash_pct": 1.7,
+    "ingredients_text": "肉及相關產品、油脂、穀物、奶類及相關產品、蔬菜纖維、礦物質、酵母",
+    "completeness_claim": null,
+    "source_url": "https://www.royalcanin.com/tw/cats/products/retail-products/mother-and-babycat",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:39:06",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "肉及相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "油脂"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "穀物"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "奶類及相關產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "酵母"
+      }
+    ]
+  },
+  {
+    "brand_name": "皇家",
+    "product_id": 31,
+    "brand_id": 5,
+    "product_name": "GIM35 貓腸胃道低卡路里控制配方",
+    "food_type": "dry",
+    "prescription_type": "腸胃道",
+    "original_kcal_value": 3714.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 371.4,
+    "protein_pct": 35.0,
+    "fat_pct": 13.0,
+    "moisture_pct": 5.3,
+    "fiber_pct": 5.2,
+    "ash_pct": 8.0,
+    "ingredients_text": "米*、脫水禽肉蛋白*、小麥麩質*、稻米粉*、玉米麩質*、蔬菜纖維、水解動物蛋白*、動物脂肪**、礦物質、甜菜漿、蛋粉*、大豆油**、酵母產品、魚油**、洋車前子殼及籽、果寡糖、裂殖壺藻油（DHA來源）**、酵母（甘露寡糖來源）、金盞花",
+    "completeness_claim": null,
+    "source_url": "產品包裝（2026-12-26 拍攝）；水分為推算值：100 減去蛋白質、脂肪、纖維、灰分、碳水，其中碳水來自皇家獸醫推薦營養配方手冊",
+    "source_checked_date": "2026-12-26",
+    "updated_at": "2026-12-26T15:39:36",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "脫水禽肉蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "稻米粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解動物蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "蛋粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "酵母產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "洋車前子"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "裂殖壺藻油"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "酵母"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "金盞花"
+      }
+    ]
+  }
+]

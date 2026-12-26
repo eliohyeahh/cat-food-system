@@ -8,3 +8,4 @@ __pycache__/
 
 # Mac 自動產生的檔案
 .DS_Store
+data/raw/
