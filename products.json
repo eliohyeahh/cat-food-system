@@ -1768,7 +1768,7 @@
     "brand_name": "皇家",
     "product_id": 17,
     "brand_id": 5,
-    "product_name": "F32 理想體態成貓",
+    "product_name": "F32 理想體態成貓專用乾糧",
     "food_type": "dry",
     "prescription_type": null,
     "original_kcal_value": 383.92,
@@ -1784,7 +1784,7 @@
     "completeness_claim": null,
     "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:38:45",
+    "updated_at": "2026-12-27T08:14:38",
     "is_prescription": false,
     "ingredients": [
       {
@@ -1883,7 +1883,7 @@
     "brand_name": "皇家",
     "product_id": 18,
     "brand_id": 5,
-    "product_name": "IN27 室內成貓",
+    "product_name": "IN27 室內成貓專用乾糧",
     "food_type": "dry",
     "prescription_type": null,
     "original_kcal_value": 374.35,
@@ -1899,7 +1899,7 @@
     "completeness_claim": null,
     "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:38:45",
+    "updated_at": "2026-12-27T08:14:38",
     "is_prescription": false,
     "ingredients": [
       {
@@ -1988,7 +1988,7 @@
     "brand_name": "皇家",
     "product_id": 19,
     "brand_id": 5,
-    "product_name": "IN+7 室內熟齡貓",
+    "product_name": "IN+7 室內熟齡貓專用乾糧",
     "food_type": "dry",
     "prescription_type": null,
     "original_kcal_value": 375.85,
@@ -2004,7 +2004,7 @@
     "completeness_claim": null,
     "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:38:45",
+    "updated_at": "2026-12-27T08:14:38",
     "is_prescription": false,
     "ingredients": [
       {
@@ -2113,7 +2113,7 @@
     "brand_name": "皇家",
     "product_id": 20,
     "brand_id": 5,
-    "product_name": "L40 體重控制成貓",
+    "product_name": "L40 體重控制成貓專用乾糧",
     "food_type": "dry",
     "prescription_type": null,
     "original_kcal_value": 338.22,
@@ -2129,7 +2129,7 @@
     "completeness_claim": null,
     "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:38:45",
+    "updated_at": "2026-12-27T08:14:38",
     "is_prescription": false,
     "ingredients": [
       {
@@ -2218,7 +2218,7 @@
     "brand_name": "皇家",
     "product_id": 21,
     "brand_id": 5,
-    "product_name": "O30 潔牙保健成貓",
+    "product_name": "O30 潔牙保健成貓專用乾糧",
     "food_type": "dry",
     "prescription_type": null,
     "original_kcal_value": 371.29,
@@ -2234,7 +2234,7 @@
     "completeness_claim": null,
     "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:38:45",
+    "updated_at": "2026-12-27T08:14:38",
     "is_prescription": false,
     "ingredients": [
       {
@@ -2328,7 +2328,7 @@
     "brand_name": "皇家",
     "product_id": 22,
     "brand_id": 5,
-    "product_name": "HS33 亮毛護膚成貓",
+    "product_name": "HS33 亮毛護膚成貓專用乾糧",
     "food_type": "dry",
     "prescription_type": null,
     "original_kcal_value": 415.27,
@@ -2344,7 +2344,7 @@
     "completeness_claim": null,
     "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:38:45",
+    "updated_at": "2026-12-27T08:14:38",
     "is_prescription": false,
     "ingredients": [
       {
@@ -2433,7 +2433,7 @@
     "brand_name": "皇家",
     "product_id": 23,
     "brand_id": 5,
-    "product_name": "IH34 有效化毛成貓",
+    "product_name": "IH34 有效化毛成貓專用乾糧",
     "food_type": "dry",
     "prescription_type": null,
     "original_kcal_value": 375.2,
@@ -2449,7 +2449,7 @@
     "completeness_claim": null,
     "source_url": "皇家台灣官網產品頁（royalcanin.com/tw）；熱量為推算值：NRC 2006 公式；官網沒標的水分或碳水為推算值：100 減去其他營養成分",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:38:45",
+    "updated_at": "2026-12-27T08:14:38",
     "is_prescription": false,
     "ingredients": [
       {
@@ -2826,6 +2826,6606 @@
         "component": "main",
         "sort_order": 19,
         "name_zh": "金盞花"
+      }
+    ]
+  },
+  {
+    "brand_name": "迷幻喵",
+    "product_id": 32,
+    "brand_id": 9,
+    "product_name": "迷幻1號 多汁雞肉+胡蘿蔔+貓草（原廠：Saftiges Huhn an leckeren Möhrchen）",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 99.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 200.0,
+    "kcal_per_100g": 99.0,
+    "protein_pct": 12.0,
+    "fat_pct": 6.0,
+    "moisture_pct": 78.0,
+    "fiber_pct": 0.4,
+    "ash_pct": 1.8,
+    "ingredients_text": "72.5% 雞肉、雞肝、雞心；肉湯 22.4%；胡蘿蔔 4%；貓草 0.1%｜營養添加：維生素D3 200 IE、維生素E 50 mg、牛磺酸 1500 mg、碘（無水碘酸鈣）0.2 mg、錳（一水硫酸錳）2 mg、鋅（一水硫酸鋅）20 mg",
+    "completeness_claim": null,
+    "source_url": "https://www.mjamjam-petfood.de/katzen/leckere-mahlzeiten/10/mjamjam-saftiges-huhn-an-leckeren-moehrchen｜德國原廠網站，成分由德文翻譯",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:19:02",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "肉湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "貓草"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "維生素D3"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "維生素E"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸鋅"
+      }
+    ]
+  },
+  {
+    "brand_name": "迷幻喵",
+    "product_id": 33,
+    "brand_id": 9,
+    "product_name": "迷幻3號 嫩鴨+幼齒胡蘿蔔（原廠：Zarte Ente & Geflügel an leckeren Möhrchen）",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 95.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 200.0,
+    "kcal_per_100g": 95.0,
+    "protein_pct": 11.0,
+    "fat_pct": 6.0,
+    "moisture_pct": 79.0,
+    "fiber_pct": 0.4,
+    "ash_pct": 2.0,
+    "ingredients_text": "71% 禽肉（鴨肉至少 27%、心臟、肝臟）；25% 肉湯；3% 胡蘿蔔；1% 礦物質｜營養添加：維生素D3 200 IE、維生素E 50 mg、牛磺酸 1500 mg、碘（無水碘酸鈣）0.2 mg、錳（一水硫酸錳）2 mg、鋅（一水硫酸鋅）20 mg",
+    "completeness_claim": null,
+    "source_url": "https://www.mjamjam-petfood.de/katzen/leckere-mahlzeiten/239/mjamjam-zarte-ente-gefluegel-an-leckeren-moehrchen｜德國原廠網站，成分由德文翻譯",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:19:02",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "禽肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "鴨肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "心臟"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "肝臟"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "肉湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "維生素D3"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "維生素E"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "硫酸鋅"
+      }
+    ]
+  },
+  {
+    "brand_name": "迷幻喵",
+    "product_id": 34,
+    "brand_id": 9,
+    "product_name": "迷幻15號 開胃火雞肉（原廠：Purer Fleischgenuss - Gute Pute Pur）",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 94.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 200.0,
+    "kcal_per_100g": 94.0,
+    "protein_pct": 11.0,
+    "fat_pct": 6.0,
+    "moisture_pct": 79.0,
+    "fiber_pct": 0.4,
+    "ash_pct": 2.2,
+    "ingredients_text": "71% 火雞肉、火雞心、火雞肝、火雞胃；28% 肉湯；0.5% 礦物質；0.5% 蛋殼｜營養添加：維生素D3 200 IE、維生素E 50 mg、牛磺酸 1500 mg、碘（無水碘酸鈣）0.2 mg、錳（一水硫酸錳）2 mg、鋅（一水硫酸鋅）20 mg",
+    "completeness_claim": null,
+    "source_url": "https://www.mjamjam-petfood.de/katzen/purer-fleischgenuss/241/mjamjam-purer-fleischgenuss-gute-pute-pur｜德國原廠網站，成分由德文翻譯",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:19:02",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "火雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "火雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "火雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "火雞胃"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "肉湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "蛋殼"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "維生素D3"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "維生素E"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "硫酸鋅"
+      }
+    ]
+  },
+  {
+    "brand_name": "迷幻喵",
+    "product_id": 35,
+    "brand_id": 9,
+    "product_name": "迷幻16號 營養羊肉（原廠：Purer Fleischgenuss - Köstliches Lamm Pur）",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 95.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 200.0,
+    "kcal_per_100g": 95.0,
+    "protein_pct": 11.0,
+    "fat_pct": 6.0,
+    "moisture_pct": 79.0,
+    "fiber_pct": 0.4,
+    "ash_pct": 2.0,
+    "ingredients_text": "71% 羊肉、羊心、羊肝、羊肺、羊腎、羊肚；28% 肉湯；0.5% 礦物質；0.5% 蛋殼｜營養添加：維生素D3 200 IE、維生素E 50 mg、牛磺酸 1500 mg、碘（無水碘酸鈣）0.2 mg、錳（一水硫酸錳）2 mg、鋅（一水硫酸鋅）20 mg",
+    "completeness_claim": null,
+    "source_url": "https://www.mjamjam-petfood.de/katzen/purer-fleischgenuss/242/mjamjam-purer-fleischgenuss-koestliches-lamm-pur｜德國原廠網站，成分由德文翻譯",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:19:02",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "羊肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "羊心"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "羊肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "羊肺"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "羊腎"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "羊肚"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "肉湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "蛋殼"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "維生素D3"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "維生素E"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "硫酸鋅"
+      }
+    ]
+  },
+  {
+    "brand_name": "葛蕾特",
+    "product_id": 39,
+    "brand_id": 10,
+    "product_name": "1號 鴨肉禽肉（原廠：DeliCATessen duck and poultry）",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 93.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 200.0,
+    "kcal_per_100g": 93.0,
+    "protein_pct": 10.2,
+    "fat_pct": 5.2,
+    "moisture_pct": 79.0,
+    "fiber_pct": 0.5,
+    "ash_pct": 2.8,
+    "ingredients_text": "鴨肉與禽肉 72%（鴨 36%：肌肉、心、胃、脖子；禽 36%：肌肉、心、肝、脖子、胃、脂肪）、雞肉湯 25.25%、礦物質 1%、石榴籽 1%（乾燥磨細）、鮭魚油 0.5%、酵母發酵物 0.14%（去活性、乾燥）、綠唇貽貝 0.1%、綠球藻 0.01%｜營養添加：維生素D3 200 IE、銅（五水硫酸銅）1.5 mg、牛磺酸 1500 mg、鋅（一水硫酸鋅）25 mg、錳（一水硫酸錳）1.4 mg、碘（無水碘酸鈣）0.75 mg",
+    "completeness_claim": null,
+    "source_url": "https://www.granatapet.de/en/duck-and-poultry-200-g-197946｜德國原廠網站，成分由英文頁面翻譯",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:19:02",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "鴨肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "鴨心"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "鴨胃"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "鴨脖子"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "禽肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "禽心"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "禽肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "禽脖子"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "禽胃"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "禽脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "雞肉湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "石榴籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "鮭魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "酵母發酵物"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "綠唇貽貝"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "綠球藻"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "維生素D3"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "硫酸鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "碘酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "葛蕾特",
+    "product_id": 40,
+    "brand_id": 10,
+    "product_name": "3號 鮭魚火雞（原廠：DeliCATessen salmon and turkey）",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 106.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 200.0,
+    "kcal_per_100g": 106.0,
+    "protein_pct": 10.6,
+    "fat_pct": 6.4,
+    "moisture_pct": 77.0,
+    "fiber_pct": 0.5,
+    "ash_pct": 2.9,
+    "ingredients_text": "鮭魚與火雞 72%（火雞 52%：肌肉、心、胃、肝、脖子；鮭魚 20%）、火雞與魚湯 25.25%、礦物質 1%、石榴籽 1%（乾燥磨細）、鮭魚油 0.5%、酵母發酵物 0.14%（去活性、乾燥）、綠唇貽貝 0.1%、綠球藻 0.01%｜營養添加：銅（五水硫酸銅）1.5 mg、牛磺酸 1500 mg、鋅（一水硫酸鋅）25 mg、錳（一水硫酸錳）1.4 mg、碘（無水碘酸鈣）0.75 mg",
+    "completeness_claim": null,
+    "source_url": "https://www.granatapet.de/en/salmon-and-turkey-200-g-197908｜德國原廠網站，成分由英文頁面翻譯",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:19:02",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "火雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "火雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "火雞胃"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "火雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "火雞脖子"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "鮭魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "火雞與魚湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "石榴籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "鮭魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "酵母發酵物"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "綠唇貽貝"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "綠球藻"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "硫酸鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "碘酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "葛蕾特",
+    "product_id": 41,
+    "brand_id": 10,
+    "product_name": "10號 純雞肉（原廠：DeliCATessen chicken PUR）",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 90.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": 200.0,
+    "kcal_per_100g": 90.0,
+    "protein_pct": 10.2,
+    "fat_pct": 5.0,
+    "moisture_pct": 80.0,
+    "fiber_pct": 0.4,
+    "ash_pct": 2.5,
+    "ingredients_text": "雞肉 72%（肌肉、心、胃、肝、脖子、脂肪）、雞肉湯 25.25%、礦物質 1%、石榴籽 1%（乾燥磨細）、鮭魚油 0.5%、酵母發酵物 0.14%（去活性、乾燥）、綠唇貽貝 0.1%、綠球藻 0.01%｜營養添加：維生素D3 200 IE、銅（五水硫酸銅）1 mg、牛磺酸 1500 mg、鋅（一水硫酸鋅）25 mg、錳（一水硫酸錳）1.4 mg、碘（無水碘酸鈣）0.75 mg",
+    "completeness_claim": null,
+    "source_url": "https://www.granatapet.de/en/chicken-pur-200-g-198080｜德國原廠網站，成分由英文頁面翻譯",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:19:02",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞心"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "雞胃"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞脖子"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "石榴籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "鮭魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "酵母發酵物"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "綠唇貽貝"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "綠球藻"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "維生素D3"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "硫酸鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "碘酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 50,
+    "brand_id": 13,
+    "product_name": "貓用k/d 腎臟病護理 海魚",
+    "food_type": "dry",
+    "prescription_type": "有助於保護重要的腎臟功能",
+    "original_kcal_value": 4084.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 408.4,
+    "protein_pct": 27.0,
+    "fat_pct": 20.7,
+    "moisture_pct": 8.0,
+    "fiber_pct": 2.9,
+    "ash_pct": 5.1,
+    "ingredients_text": "糙米、玉米筋質粉、雞脂肪、釀造米、全穀粒玉米、海魚、雞肉、豌豆蛋白、全穀粒小麥、蛋製品、雞肝香料、纖維素粉、小麥筋質、魚油、硫酸鈣、乳酸、黃豆油、檸檬酸鉀、左旋精胺酸、左旋離胺酸、甜菜鹼、碳酸鈣、氯化膽鹼、全穀粒燕麥、左旋蘇胺酸、果寡糖 (FOS)、維生素 (維生素E添加劑、菸鹼酸添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、硝酸硫胺(維生素B1)、維生素B6、泛酸鈣、核黃素添加劑、生物素、維生素A添加劑、維生素B12添加劑、葉酸、維生素D3添加劑)、牛磺酸、氯化鉀、碘鹽、DL-蛋胺酸、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、左旋肉酸素、左旋色胺酸、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/291",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:07:32",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "糙米"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "玉米筋質粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "全穀粒玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "海魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "豌豆蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "全穀粒小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "蛋製品"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "左旋精胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "甜菜鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "全穀粒燕麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "左旋蘇胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 45,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 46,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 47,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 48,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 49,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 50,
+        "name_zh": "左旋色胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 51,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 52,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 53,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 51,
+    "brand_id": 13,
+    "product_name": "貓用k/d 雞肉",
+    "food_type": "dry",
+    "prescription_type": "有助於保護重要的腎臟功能",
+    "original_kcal_value": 4083.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 408.3,
+    "protein_pct": 26.3,
+    "fat_pct": 21.3,
+    "moisture_pct": 8.0,
+    "fiber_pct": 3.3,
+    "ash_pct": 5.4,
+    "ingredients_text": "雞肉、糙米、玉米筋質粉、雞脂肪、釀造米、全穀粒小麥、豌豆蛋白、蛋製品、雞肝香料、纖維素粉、魚油、乳酸、硫酸鈣、黃豆油、左旋蘇胺酸、檸檬酸鉀、左旋精胺酸、左旋離胺酸、甜菜鹼、碳酸鈣、全穀粒燕麥、氯化膽鹼、DL-蛋胺酸、果寡糖 (FOS)、氯化鉀、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、維生素B6、泛酸鈣、核黃素添加劑、維生素A添加劑、生物素、維生素B12添加劑、葉酸、維生素D3添加劑)、牛磺酸、碘鹽、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、左旋肉酸素、左旋色胺酸、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/194",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:07:32",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "糙米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米筋質粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "全穀粒小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "豌豆蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "蛋製品"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "左旋蘇胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "左旋精胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "甜菜鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "全穀粒燕麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 45,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 46,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 47,
+        "name_zh": "左旋色胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 48,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 49,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 50,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 52,
+    "brand_id": 13,
+    "product_name": "貓用 c/d 全效",
+    "food_type": "dry",
+    "prescription_type": "有助貓咪的泌尿道健康",
+    "original_kcal_value": 3896.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 389.6,
+    "protein_pct": 30.2,
+    "fat_pct": 15.4,
+    "moisture_pct": 10.0,
+    "fiber_pct": 0.6,
+    "ash_pct": 5.4,
+    "ingredients_text": "雞肉、碎珍珠大麥、玉米蛋白粉、釀造米、雞脂肪、全穀粒玉米、雞肉粉、蛋製品、豬香料、黃豆油、魚油、乳酸、硫酸鈣、左旋離胺酸、氯化膽鹼、氯化鉀、牛磺酸、維生素 (維生素E添加劑、菸鹼酸添加劑、硝酸硫胺(維生素B1)、泛酸鈣、維生素B6、維生素A添加劑、核黃素添加劑、生物素、維生素B12添加劑、葉酸、維生素D3添加劑)、檸檬酸鉀、碘鹽、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、左旋色胺酸、添加綜合維生素E類以保鮮、DL-蛋胺酸、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/290",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:07:32",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "碎珍珠大麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "全穀粒玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "蛋製品"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "豬香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "左旋色胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 53,
+    "brand_id": 13,
+    "product_name": "貓用 c/d stress紓解緊迫",
+    "food_type": "dry",
+    "prescription_type": "幫助貓咪的泌尿系統護理，並添加紓壓成分，有助舒緩緊張情緒",
+    "original_kcal_value": 3895.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 389.5,
+    "protein_pct": 31.1,
+    "fat_pct": 15.7,
+    "moisture_pct": 8.0,
+    "fiber_pct": 0.6,
+    "ash_pct": 5.4,
+    "ingredients_text": "雞肉、碎珍珠大麥、玉米蛋白粉、釀造米、雞脂肪、全穀粒玉米、雞肉粉、蛋製品、豬香料、黃豆油、魚油、乳酸、硫酸鈣、左旋離胺酸、氯化膽鹼、氯化鉀、牛磺酸、維生素 (維生素E添加劑、菸鹼酸添加劑、硝酸硫胺(維生素B1)、泛酸鈣、維生素B6、維生素A添加劑、核黃素添加劑、生物素、維生素B12添加劑、葉酸、維生素D3添加劑)、檸檬酸鉀、乾燥水解酪蛋白、左旋色胺酸、碘鹽、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、添加綜合維生素E類以保鮮、DL-蛋胺酸、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/316",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:07:32",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "碎珍珠大麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "全穀粒玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "蛋製品"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "豬香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "乾燥水解酪蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "左旋色胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 54,
+    "brand_id": 13,
+    "product_name": "貓用 GI Biome 健康腸菌叢 紓解緊迫",
+    "food_type": "dry",
+    "prescription_type": "幫助管理複雜的腸胃狀況",
+    "original_kcal_value": 3807.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 380.7,
+    "protein_pct": 34.3,
+    "fat_pct": 15.6,
+    "moisture_pct": 8.0,
+    "fiber_pct": 3.0,
+    "ash_pct": 4.8,
+    "ingredients_text": "雞肉、釀造米、玉米蛋白粉、雞脂肪、小麥筋質、豌豆蛋白、全穀粒玉米、雞肉粉、全穀粒燕麥、胡桃殼粉、碎珍珠大麥、脫水甜菜漿、雞肝香料、亞麻仁籽、洋車前子殼、脫水柑橘漿、魚油、乳酸、左旋離胺酸、南瓜、壓萃蔓越莓、果寡糖 (FOS)、氯化鉀、DL-蛋胺酸、氯化膽鹼、牛磺酸、碘鹽、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、維生素A添加劑、泛酸鈣、核黃素添加劑、生物素、維生素B12添加劑、維生素B6、葉酸、維生素D3添加劑)、乾燥水解酪蛋白、硫酸鈣、左旋色胺酸、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/191",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:07:32",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "豌豆蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "全穀粒玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "全穀粒燕麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "胡桃殼粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "碎珍珠大麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "洋車前子殼"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "脫水柑橘漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "南瓜"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "壓萃蔓越莓"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "乾燥水解酪蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "左旋色胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 45,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 46,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 47,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 48,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 49,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 50,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 51,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 55,
+    "brand_id": 13,
+    "product_name": "貓用 m/d",
+    "food_type": "dry",
+    "prescription_type": "幫助貓咪減輕體重，並管理血糖",
+    "original_kcal_value": 3983.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 398.3,
+    "protein_pct": 48.4,
+    "fat_pct": 20.1,
+    "moisture_pct": 8.0,
+    "fiber_pct": 4.0,
+    "ash_pct": 5.7,
+    "ingredients_text": "雞副產品粉、玉米筋質粉、雞肉、雞脂肪、小麥筋質、馬鈴薯蛋白、纖維素粉、豬肉蛋白萃取物、玉米澱粉、番薯、雞肝香料、亞麻仁籽、乳酸、左旋離胺酸、氯化鉀、果寡糖 (FOS)、氯化膽鹼、碘鹽、左旋精胺酸、魚油、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、泛酸鈣、維生素B6、維生素A添加劑、核黃素添加劑、生物素、維生素B12添加劑、葉酸、維生素D3添加劑)、牛磺酸、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、左旋肉酸素、碳酸鈣、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/200",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:07:32",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞副產品粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "玉米筋質粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "馬鈴薯蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "豬肉蛋白萃取物"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "玉米澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "番薯"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "左旋精胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 56,
+    "brand_id": 13,
+    "product_name": "貓用 Metabolic體重管理",
+    "food_type": "dry",
+    "prescription_type": "透過促進新陳代謝來幫助貓咪自然地減重",
+    "original_kcal_value": 3398.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 339.8,
+    "protein_pct": 35.5,
+    "fat_pct": 12.3,
+    "moisture_pct": 8.0,
+    "fiber_pct": 9.0,
+    "ash_pct": 6.1,
+    "ingredients_text": "雞副產品粉、釀造米、玉米筋質粉、纖維素粉、脫水番茄粕、亞麻仁籽、雞脂肪、小麥筋質、脫水甜菜漿、雞肝香料、椰子油、乳酸、硫酸鈣、左旋離胺酸、氯化鉀、胡蘿蔔、氯化膽鹼、DL-蛋胺酸、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、泛酸鈣、維生素B6、維生素A添加劑、核黃素添加劑、生物素、維生素B12添加劑、葉酸、維生素D3添加劑)、牛磺酸、碘鹽、礦物質 (硫酸錳、硫酸亞鐵、氧化鋅、硫酸銅、碘酸鈣、亞硒酸鈉)、左旋肉酸素、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/202",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:07:32",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞副產品粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米筋質粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "脫水番茄粕"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "椰子油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 58,
+    "brand_id": 13,
+    "product_name": "成貓 口腔保健 雞肉與糙米特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3715.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 371.5,
+    "protein_pct": 30.3,
+    "fat_pct": 18.9,
+    "moisture_pct": 10.0,
+    "fiber_pct": 7.9,
+    "ash_pct": 5.2,
+    "ingredients_text": "雞肉、糙米、玉米蛋白粉、雞脂肪、纖維素粉、小麥筋質、雞肉粉、雞肝香料、亞麻仁籽、乳酸、氯化鉀、硫酸鈣、左旋離胺酸、氯化膽鹼、DL-蛋胺酸、碘鹽、維生素（維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、泛酸鈣、維生素B6、核黃素添加劑、維生素A添加劑、生物素、維生素B12添加劑、葉酸、維生素D3添加劑）、牛磺酸、礦物質（硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉）、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/251",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "糙米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 59,
+    "brand_id": 13,
+    "product_name": "室內成貓 11歲以上 雞肉特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3772.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 377.2,
+    "protein_pct": 31.2,
+    "fat_pct": 18.6,
+    "moisture_pct": 9.0,
+    "fiber_pct": 7.8,
+    "ash_pct": 5.4,
+    "ingredients_text": "雞肉、全穀粒小麥、玉米蛋白粉、雞脂肪、小麥筋質、纖維素粉、釀造米、雞肉粉、雞肝香料、脫水甜菜漿、乳酸、硫酸鈣、黃豆油、魚油、氯化鉀、氯化膽鹼、全穀粒燕麥、果寡糖 (FOS)、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、維生素A添加劑、泛酸鈣、核黃素添加劑、生物素、維生素B12添加劑、維生素B6、葉酸、維生素D3添加劑)、碘鹽、牛磺酸、碳酸鈣、DL-蛋胺酸、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、左旋肉鹼、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：北美包裝標示最高值 https://www.chewy.com/hills-science-diet-adult-11-indoor/dp/160320",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "全穀粒小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "全穀粒燕麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 60,
+    "brand_id": 13,
+    "product_name": "室內成貓 7歲以上 雞肉特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3574.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 357.4,
+    "protein_pct": 31.5,
+    "fat_pct": 14.7,
+    "moisture_pct": 8.0,
+    "fiber_pct": 7.7,
+    "ash_pct": 5.4,
+    "ingredients_text": "雞肉、全穀粒小麥、玉米蛋白粉、小麥筋質、纖維素粉、雞脂肪、釀造米、脫水甜菜漿、雞肝香料、乳酸、黃豆油、氯化鉀、魚油、硫酸鈣、氯化膽鹼、磷酸二鈣、全穀粒燕麥、碳酸鈣、碘鹽、果寡糖 (FOS)、牛磺酸、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、硝酸硫胺(維生素B1)、菸鹼酸添加劑、泛酸鈣、維生素A添加劑、生物素、維生素B6、維生素B12添加劑、核黃素添加劑、葉酸、維生素D3添加劑)、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、左旋肉鹼、左旋精胺酸、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/122",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "全穀粒小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "全穀粒燕麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "左旋精胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 61,
+    "brand_id": 13,
+    "product_name": "室內成貓 雞肉特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3492.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 349.2,
+    "protein_pct": 33.2,
+    "fat_pct": 13.6,
+    "moisture_pct": 8.0,
+    "fiber_pct": 7.8,
+    "ash_pct": 6.1,
+    "ingredients_text": "雞肉、全穀粒小麥、玉米蛋白粉、纖維素粉、雞脂肪、糙米、雞肉粉、小麥筋質、脫水甜菜漿、雞肝香料、黃豆油、乳酸、硫酸鈣、魚油、氯化鉀、氯化膽鹼、碘鹽、全穀粒燕麥、果寡糖(FOS)、維生素（維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、維生素A添加劑、泛酸鈣、核黃素添加劑、生物素、維生素B12添加劑、維生素B6、葉酸、維生素D3添加劑）、牛磺酸、左旋離胺酸、磷酸二鈣、礦物質（硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉）、左旋肉鹼、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/236",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "全穀粒小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "糙米"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "全穀粒燕麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 62,
+    "brand_id": 13,
+    "product_name": "成貓 7歲以上 毛球控制 雞肉特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3713.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 371.3,
+    "protein_pct": 29.3,
+    "fat_pct": 17.8,
+    "moisture_pct": 8.0,
+    "fiber_pct": 8.3,
+    "ash_pct": 5.5,
+    "ingredients_text": "雞肉、碎珍珠大麥、玉米蛋白粉、雞脂肪、纖維素粉、豌豆蛋白、小麥筋質、全穀粒小麥、脫水甜菜漿、雞肝香料、乳酸、硫酸鈣、魚油、氯化鉀、氯化膽鹼、磷酸二鈣、碳酸鈣、碘鹽、維生素（維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、維生素A添加劑、泛酸鈣、核黃素添加劑、生物素、維生素B12添加劑、維生素B6、葉酸、維生素D3添加劑）、牛磺酸、礦物質（硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉）、左旋肉鹼、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/185",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "碎珍珠大麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "豌豆蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "全穀粒小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 63,
+    "brand_id": 13,
+    "product_name": "成貓 低卡 雞肉特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3171.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 317.1,
+    "protein_pct": 34.5,
+    "fat_pct": 7.7,
+    "moisture_pct": 10.0,
+    "fiber_pct": 5.4,
+    "ash_pct": 5.9,
+    "ingredients_text": "雞肉、釀造米、全穀粒小麥、玉米蛋白粉、小麥筋質、纖維素粉、雞肉粉、雞脂肪、脫水甜菜漿、雞肝香料、乳酸、硫酸鈣、氯化鉀、碘鹽、左旋離胺酸、全穀粒燕麥、氯化膽鹼、果寡糖（FOS）、DL-蛋胺酸、牛磺酸、維生素（維生素E添加劑、抗壞血酸多聚磷酸酯（維生素C來源）、菸鹼酸添加劑、硝酸硫胺（維生素B1）、維生素A添加劑、泛酸鈣、生物素、維生素B12添加劑、核黃素添加劑、維生素B6、葉酸、維生素D3添加劑）、礦物質（硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉）、左旋肉鹼、碳酸鈣、磷酸二鈣、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：北美包裝標示最高值 https://www.chewy.com/hills-science-diet-adult-light-dry/dp/34072",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "全穀粒小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "全穀粒燕麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 64,
+    "brand_id": 13,
+    "product_name": "成貓 完美消化 雞肉、大麥及全燕麥特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3851.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 385.1,
+    "protein_pct": 32.2,
+    "fat_pct": 16.6,
+    "moisture_pct": 8.0,
+    "fiber_pct": 1.8,
+    "ash_pct": 6.2,
+    "ingredients_text": "雞肉、碎珍珠大麥、玉米筋質粉、雞脂肪、全穀粒燕麥、全穀粒玉米、雞肉粉、蛋製品、雞肝香料、胡桃殼粉、乳酸、硫酸鈣、氯化鉀、亞麻仁籽、脫水甜菜漿、脫水柑橘漿、左旋離胺酸、黃豆油、碘鹽、氯化膽鹼、壓萃蔓越莓、牛磺酸、南瓜、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、維生素A添加劑、泛酸鈣、核黃素添加劑、生物素、維生素B12添加劑、維生素B6、葉酸、維生素D3添加劑)、魚油、碳酸鈣、DL-蛋胺酸、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：北美包裝標示最高值 https://www.chewy.com/ca/hills-science-diet-adult-perfect/dp/1000035550",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "碎珍珠大麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米筋質粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "全穀粒燕麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "全穀粒玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "蛋製品"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "胡桃殼粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "脫水柑橘漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "壓萃蔓越莓"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "南瓜"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 45,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 46,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 47,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 65,
+    "brand_id": 13,
+    "product_name": "成貓 完美體重 雞肉特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3412.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 341.2,
+    "protein_pct": 36.2,
+    "fat_pct": 10.9,
+    "moisture_pct": 8.0,
+    "fiber_pct": 5.5,
+    "ash_pct": 6.7,
+    "ingredients_text": "雞肉、釀造米、玉米蛋白粉、小麥筋質、燕麥纖維、雞肉粉、脫水番茄粕、脫水甜菜漿、亞麻仁籽、雞脂肪、雞肝香料、椰子油、乳酸、硫酸鈣、氯化鉀、左旋離胺酸、氯化膽鹼、胡蘿蔔、DL-蛋胺酸、牛磺酸、碘鹽、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、維生素A添加劑、泛酸鈣、核黃素添加劑、生物素、維生素B12添加劑、維生素B6、葉酸、維生素D3添加劑)、磷酸二鈣、礦物質 (硫酸錳、硫酸亞鐵、氧化鋅、硫酸銅、碘酸鈣、亞硒酸鈉)、左旋肉鹼、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/179",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "燕麥纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "脫水番茄粕"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "椰子油"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 66,
+    "brand_id": 13,
+    "product_name": "成貓 泌尿道毛球控制 雞肉與米特調食譜",
+    "food_type": "dry",
+    "prescription_type": null,
+    "original_kcal_value": 3689.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": null,
+    "kcal_per_100g": 368.9,
+    "protein_pct": 31.8,
+    "fat_pct": 17.6,
+    "moisture_pct": 8.0,
+    "fiber_pct": 8.4,
+    "ash_pct": 5.5,
+    "ingredients_text": "雞肉、全穀粒小麥、玉米蛋白粉、纖維素粉、雞脂肪、小麥筋質、釀造米、雞肝香料、蛋製品、雞肉粉、脫水甜菜漿、黃豆油、乳酸、硫酸鈣、魚油、氯化膽鹼、氯化鉀、左旋離胺酸、亞麻仁籽、牛磺酸、DL-蛋胺酸、維生素 (維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、硝酸硫胺(維生素B1)、維生素A添加劑、泛酸鈣、核黃素添加劑、生物素、維生素B12添加劑、維生素B6、葉酸、維生素D3添加劑)、檸檬酸鉀、碘鹽、碳酸鈣、礦物質 (硫酸亞鐵、氧化鋅、硫酸銅、氧化錳、碘酸鈣、亞硒酸鈉)、左旋肉鹼、左旋色胺酸、添加綜合維生素E類以保鮮、天然香料、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/181",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:12:04",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "全穀粒小麥"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "玉米蛋白粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "蛋製品"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "雞肉粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "乳酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "左旋色胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 45,
+        "name_zh": "綜合維生素E類"
+      },
+      {
+        "component": "main",
+        "sort_order": 46,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 47,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 73,
+    "brand_id": 13,
+    "product_name": "貓用 c/d 全效 鮪魚燉蔬菜罐頭",
+    "food_type": "wet",
+    "prescription_type": "有助貓咪的泌尿道健康",
+    "original_kcal_value": 821.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": 82.0,
+    "kcal_per_100g": 82.1,
+    "protein_pct": 8.3,
+    "fat_pct": 3.6,
+    "moisture_pct": 79.9,
+    "fiber_pct": 0.1,
+    "ash_pct": 1.7,
+    "ingredients_text": "水、豬肝、胡蘿蔔、雞肉、鮪魚、小麥筋質、米、菠菜、玉米澱粉、水解雞香料、魚油、雞脂肪、海藻酸鉀、黃豆油、二氧化鈦色素、氯化鈣、磷酸二鈣、瓜爾豆膠、硫酸鈣、牛磺酸、氯化膽鹼、維生素 (維生素E添加劑、硝酸硫胺(維生素B1)、菸鹼酸添加劑、維生素B6、泛酸鈣、維生素B12添加劑、核黃素添加劑、生物素、水溶性維生素K、維生素D3添加劑、葉酸)、檸檬酸鉀、三聚磷酸鈉、碘鹽、礦物質 (氧化鋅、硫酸亞鐵、硫酸錳、硫酸銅、碘酸鈣)、β-胡蘿蔔素、碳酸鈣",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分用官網熱量反推",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:13:00",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "豬肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "鮪魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "菠菜"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "玉米澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "水解雞香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "海藻酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "黃豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "二氧化鈦色素"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "氯化鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "瓜爾豆膠"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "水溶性維生素K"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "三聚磷酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "β-胡蘿蔔素"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "碳酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 74,
+    "brand_id": 13,
+    "product_name": "貓用 c/d 全效 雞肉罐頭",
+    "food_type": "wet",
+    "prescription_type": "有助貓咪的泌尿道健康",
+    "original_kcal_value": 1118.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": 156.0,
+    "kcal_per_100g": 111.8,
+    "protein_pct": 10.6,
+    "fat_pct": 5.6,
+    "moisture_pct": 74.3,
+    "fiber_pct": 0.2,
+    "ash_pct": 1.5,
+    "ingredients_text": "豬副產品、水、豬肝、雞肉、釀造米、玉米澱粉、雞脂肪、黃豆粉、雞肝香料、魚油、水解雞香料、硫酸鈣、瓜爾豆膠、啤酒酵母、氯化膽鹼、氯化鈣、DL-蛋胺酸、維生素 (維生素E添加劑、硝酸硫胺(維生素B1)、維生素B6、菸鹼酸添加劑、泛酸鈣、維生素B12添加劑、核黃素添加劑、生物素、葉酸、維生素D3添加劑)、碘鹽、牛磺酸、檸檬酸鉀、氯化鉀、礦物質 (氧化鋅、硫酸亞鐵、硫酸錳、硫酸銅、碘酸鈣)、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分用官網熱量反推",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:13:00",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "豬副產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "豬肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "釀造米"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "玉米澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "黃豆粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "水解雞香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "瓜爾豆膠"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "啤酒酵母"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "氯化鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 75,
+    "brand_id": 13,
+    "product_name": "成貓 完美體重主食罐頭 香烤雞肉佐時蔬",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 758.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": 82.0,
+    "kcal_per_100g": 75.8,
+    "protein_pct": 8.3,
+    "fat_pct": 2.6,
+    "moisture_pct": 78.6,
+    "fiber_pct": 2.0,
+    "ash_pct": 1.5,
+    "ingredients_text": "雞湯、豬肝、胡蘿蔔、雞肉、菠菜、小麥筋質、米澱粉、纖維素粉、米、亞麻仁籽、脫水番茄粕、雞肝香料、椰子油、海藻酸鉀、氯化鈣、磷酸二鈣、天然香料、乳酸鈣、葡萄糖酸鈣、磷酸二氫鈉、瓜爾豆膠、氯化膽鹼、維生素 (維生素E添加劑、硝酸硫胺(維生素B1)、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、泛酸鈣、維生素B12添加劑、維生素B6、生物素、核黃素添加劑、維生素D3添加劑、葉酸)、牛磺酸、碘鹽、白胺酸、三聚磷酸鈉、左旋肉酸素、礦物質 (氧化鋅、硫酸亞鐵、硫酸錳、硫酸銅、碘酸鈣)",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分用官網熱量反推",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:13:00",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "豬肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "菠菜"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "米澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "脫水番茄粕"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "椰子油"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "海藻酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "氯化鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "乳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "葡萄糖酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "磷酸二氫鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "瓜爾豆膠"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "白胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "三聚磷酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "碘酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 76,
+    "brand_id": 13,
+    "product_name": "成貓 完美體重 鮭魚燴蔬菜主食罐",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 816.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": 82.0,
+    "kcal_per_100g": 81.6,
+    "protein_pct": 8.6,
+    "fat_pct": 3.1,
+    "moisture_pct": 77.4,
+    "fiber_pct": 2.3,
+    "ash_pct": 1.5,
+    "ingredients_text": "雞湯、豬肝、胡蘿蔔、鮭魚、小麥筋質、纖維素粉、雞肉、菠菜、米澱粉、米、鮪魚、脫水番茄粕、亞麻仁籽、水解雞香料、椰子油、海藻酸鉀、氯化鈣、磷酸二鈣、天然香料、乳酸鈣、葡萄糖酸鈣、磷酸二氫鈉、瓜爾豆膠、氯化膽鹼、維生素（維生素E添加劑、硝酸硫胺(維生素B1)、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、泛酸鈣、維生素B12添加劑、維生素B6、生物素、核黃素添加劑、水溶性維生素K、葉酸）、牛磺酸、白胺酸、三聚磷酸鈉、碘鹽、左旋肉鹼、礦物質（氧化鋅、硫酸亞鐵、硫酸錳、硫酸銅、碘酸鈣）",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分用官網熱量反推",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:13:00",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "豬肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "鮭魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "菠菜"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "米澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "鮪魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "脫水番茄粕"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "水解雞香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "椰子油"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "海藻酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "氯化鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "乳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "葡萄糖酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "磷酸二氫鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "瓜爾豆膠"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "水溶性維生素K"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "白胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "三聚磷酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 45,
+        "name_zh": "碘酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 77,
+    "brand_id": 13,
+    "product_name": "成貓 敏感胃腸與皮膚 雞肉佐蔬菜主食罐",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 1073.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": 82.0,
+    "kcal_per_100g": 107.3,
+    "protein_pct": 10.8,
+    "fat_pct": 5.5,
+    "moisture_pct": 75.0,
+    "fiber_pct": 0.6,
+    "ash_pct": 1.6,
+    "ingredients_text": "雞湯、雞肉、火雞肉、胡蘿蔔、綠豌豆、蛋白、馬鈴薯澱粉、雞脂肪、菠菜、雞肝香料、氯化膽鹼、左旋離胺酸、魚油、氯化鈣、磷酸氫二鈉、壓萃蔓越莓、氯化鉀、牛磺酸、維生素（維生素E添加劑、硝酸硫胺(維生素B1)、抗壞血酸(維生素C來源)、菸鹼酸添加劑、維生素B6、泛酸鈣、維生素B12添加劑、核黃素添加劑、生物素、維生素D3添加劑、葉酸）、DL-蛋胺酸、礦物質（氧化鋅、硫酸亞鐵、硫酸錳、硫酸銅、碘酸鈣）、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分用官網熱量反推；成分抄自包裝，「蛋白」指雞蛋的蛋白",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:13:00",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "火雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "綠豌豆"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "馬鈴薯澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "菠菜"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "氯化鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "磷酸氫二鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "壓萃蔓越莓"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "氯化鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "抗壞血酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 78,
+    "brand_id": 13,
+    "product_name": "成貓 泌尿道毛球控制 鮪魚燴蔬菜主食罐",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 859.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": 82.0,
+    "kcal_per_100g": 85.9,
+    "protein_pct": 7.4,
+    "fat_pct": 4.8,
+    "moisture_pct": 78.9,
+    "fiber_pct": 1.9,
+    "ash_pct": 1.5,
+    "ingredients_text": "雞湯、豬肝、雞肉、胡蘿蔔、鮪魚、雞脂肪、纖維素粉、米澱粉、小麥筋質、菠菜、米、水解雞香料、脫水甜菜漿、海藻酸鉀、檸檬酸鉀、氯化鈣、魚油、磷酸二鈣、硫酸鈣、瓜爾豆膠、氯化膽鹼、磷酸二氫鈉、維生素（維生素E添加劑、抗壞血酸多聚磷酸酯(維生素C來源)、硝酸硫胺(維生素B1)、菸鹼酸添加劑、抗壞血酸(維生素C來源)、泛酸鈣、維生素B12添加劑、維生素B6、生物素、核黃素添加劑、維生素A添加劑、葉酸、水溶性維生素K、維生素D3添加劑）、牛磺酸、碘鹽、三聚磷酸鈉、DL-蛋胺酸、左旋肉鹼、礦物質（氧化鋅、硫酸亞鐵、硫酸錳、硫酸銅、碘酸鈣）、碳酸鈣、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分用官網熱量反推",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:13:00",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "豬肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "鮪魚"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "米澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "小麥筋質"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "菠菜"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "水解雞香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "海藻酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "氯化鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "瓜爾豆膠"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "磷酸二氫鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "抗壞血酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "維生素A添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "水溶性維生素K"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "碘鹽"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "三聚磷酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "DL-蛋胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 45,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 46,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 47,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 48,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 79,
+    "brand_id": 13,
+    "product_name": "成貓 泌尿道毛球控制主食罐頭 香嫩雞肉",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 1019.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": 82.0,
+    "kcal_per_100g": 101.9,
+    "protein_pct": 9.3,
+    "fat_pct": 5.4,
+    "moisture_pct": 74.4,
+    "fiber_pct": 2.4,
+    "ash_pct": 1.8,
+    "ingredients_text": "水、雞肉、火雞內臟、豬副產品、豬肝、纖維素粉、玉米澱粉、米、黃豆粉、脫水甜菜漿、雞肝香料、天然香料、魚粉、瓜爾豆膠、啤酒酵母、左旋色胺酸、磷酸二氫鈉、檸檬酸鉀、碳酸鈣、魚油、氯化膽鹼、維生素 (維生素E添加劑、硝酸硫胺(維生素B1)、維生素B6、菸鹼酸添加劑、泛酸鈣、維生素B12添加劑、核黃素添加劑、生物素、水溶性維生素K、葉酸、維生素D3添加劑)、左旋離胺酸、牛磺酸、左旋肉酸素、礦物質 (氧化鋅、硫酸亞鐵、硫酸錳、硫酸銅、碘酸鈣)、β-胡蘿蔔素",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分用官網熱量反推",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:13:00",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "水"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "火雞內臟"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "豬副產品"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "豬肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "纖維素粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "玉米澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "黃豆粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "天然香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "魚粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "瓜爾豆膠"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "啤酒酵母"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "左旋色胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "磷酸二氫鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "檸檬酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "碳酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "水溶性維生素K"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "左旋肉鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "硫酸亞鐵"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "硫酸錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "硫酸銅"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "β-胡蘿蔔素"
+      }
+    ]
+  },
+  {
+    "brand_name": "希爾思",
+    "product_id": 80,
+    "brand_id": 13,
+    "product_name": "成貓完美消化 雞肉佐蔬菜與米 健康美饌 主食罐",
+    "food_type": "wet",
+    "prescription_type": null,
+    "original_kcal_value": 758.0,
+    "original_kcal_unit": "kcal/kg",
+    "can_weight_g": 82.0,
+    "kcal_per_100g": 75.8,
+    "protein_pct": 6.4,
+    "fat_pct": 3.5,
+    "moisture_pct": 81.5,
+    "fiber_pct": 0.4,
+    "ash_pct": 1.4,
+    "ingredients_text": "雞湯、雞肉、豬肝、胡蘿蔔、米、米澱粉、馬鈴薯蛋白、菠菜、雞脂肪、雞肝香料、海藻酸鉀、胡桃殼粉、氯化鈣、磷酸二鈣、亞麻仁籽、脫水甜菜漿、硫酸鈣、脫水柑橘漿、三聚磷酸鈉、南瓜、瓜爾豆膠、燕麥纖維、氯化膽鹼、維生素 (維生素E添加劑、硝酸硫胺(維生素B1)、抗壞血酸多聚磷酸酯(維生素C來源)、菸鹼酸添加劑、泛酸鈣、維生素B12添加劑、維生素B6、生物素、核黃素添加劑、水溶性維生素K、葉酸、維生素D3添加劑)、左旋離胺酸、牛磺酸、壓萃蔓越莓、氧化鎂、礦物質 (氧化鋅、氧化錳、碘酸鈣、亞硒酸鈉)、碳酸鈣",
+    "completeness_claim": null,
+    "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分用官網熱量反推",
+    "source_checked_date": "2026-12-27",
+    "updated_at": "2026-12-27T08:13:00",
+    "is_prescription": false,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "雞湯"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "雞肉"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "豬肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "胡蘿蔔"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "米澱粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "馬鈴薯蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "菠菜"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "雞脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "雞肝香料"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "海藻酸鉀"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "胡桃殼粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "氯化鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "磷酸二鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "亞麻仁籽"
+      },
+      {
+        "component": "main",
+        "sort_order": 16,
+        "name_zh": "脫水甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 17,
+        "name_zh": "硫酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 18,
+        "name_zh": "脫水柑橘漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 19,
+        "name_zh": "三聚磷酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 20,
+        "name_zh": "南瓜"
+      },
+      {
+        "component": "main",
+        "sort_order": 21,
+        "name_zh": "瓜爾豆膠"
+      },
+      {
+        "component": "main",
+        "sort_order": 22,
+        "name_zh": "燕麥纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 23,
+        "name_zh": "氯化膽鹼"
+      },
+      {
+        "component": "main",
+        "sort_order": 24,
+        "name_zh": "維生素E添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 25,
+        "name_zh": "硝酸硫胺"
+      },
+      {
+        "component": "main",
+        "sort_order": 26,
+        "name_zh": "抗壞血酸多聚磷酸酯"
+      },
+      {
+        "component": "main",
+        "sort_order": 27,
+        "name_zh": "菸鹼酸添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 28,
+        "name_zh": "泛酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 29,
+        "name_zh": "維生素B12添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 30,
+        "name_zh": "維生素B6"
+      },
+      {
+        "component": "main",
+        "sort_order": 31,
+        "name_zh": "生物素"
+      },
+      {
+        "component": "main",
+        "sort_order": 32,
+        "name_zh": "核黃素添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 33,
+        "name_zh": "水溶性維生素K"
+      },
+      {
+        "component": "main",
+        "sort_order": 34,
+        "name_zh": "葉酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 35,
+        "name_zh": "維生素D3添加劑"
+      },
+      {
+        "component": "main",
+        "sort_order": 36,
+        "name_zh": "左旋離胺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 37,
+        "name_zh": "牛磺酸"
+      },
+      {
+        "component": "main",
+        "sort_order": 38,
+        "name_zh": "壓萃蔓越莓"
+      },
+      {
+        "component": "main",
+        "sort_order": 39,
+        "name_zh": "氧化鎂"
+      },
+      {
+        "component": "main",
+        "sort_order": 40,
+        "name_zh": "氧化鋅"
+      },
+      {
+        "component": "main",
+        "sort_order": 41,
+        "name_zh": "氧化錳"
+      },
+      {
+        "component": "main",
+        "sort_order": 42,
+        "name_zh": "碘酸鈣"
+      },
+      {
+        "component": "main",
+        "sort_order": 43,
+        "name_zh": "亞硒酸鈉"
+      },
+      {
+        "component": "main",
+        "sort_order": 44,
+        "name_zh": "碳酸鈣"
       }
     ]
   }
