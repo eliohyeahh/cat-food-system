@@ -1,6 +1,6 @@
 [
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 1,
     "brand_id": 1,
     "product_name": "1+1益生菌半濕食主食罐 雞肉莓果",
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 2,
     "brand_id": 1,
     "product_name": "1+1益生菌半濕食主食罐 綜合海陸",
@@ -275,7 +275,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 3,
     "brand_id": 1,
     "product_name": "1+1益生菌半濕食主食罐 綜合蝦貝",
@@ -415,7 +415,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 4,
     "brand_id": 1,
     "product_name": "1+1益生菌半濕食主食罐 四種魚｜白肉",
@@ -560,7 +560,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 6,
     "brand_id": 1,
     "product_name": "1+1滴雞精貓肉泥主食罐 野味火雞",
@@ -710,7 +710,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 7,
     "brand_id": 1,
     "product_name": "1+1滴雞精貓肉泥主食罐 香嫩鴨胸",
@@ -860,7 +860,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 8,
     "brand_id": 1,
     "product_name": "1+1滴雞精貓肉泥主食罐 白蝦干貝",
@@ -1025,7 +1025,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 9,
     "brand_id": 1,
     "product_name": "1+1貓奶粉幼母貓主食罐 厚奶燉雞",
@@ -1175,7 +1175,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 10,
     "brand_id": 1,
     "product_name": "1+1貓奶粉幼母貓主食罐 厚奶虱目魚",
@@ -1330,7 +1330,7 @@
     ]
   },
   {
-    "brand_name": "好味小姐",
+    "brand_name": "好味小姐 LadyFlavor",
     "product_id": 11,
     "brand_id": 1,
     "product_name": "1+1貓奶粉幼母貓主食罐 厚奶鱸魚",
@@ -1485,7 +1485,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 12,
     "brand_id": 5,
     "product_name": "K36W 幼貓主食濕糧",
@@ -1545,7 +1545,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 13,
     "brand_id": 5,
     "product_name": "IH34W 有效化毛貓主食濕糧",
@@ -1605,7 +1605,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 14,
     "brand_id": 5,
     "product_name": "UC33W 泌尿道保健貓主食濕糧",
@@ -1655,7 +1655,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 15,
     "brand_id": 5,
     "product_name": "S33W 腸胃保健貓主食濕糧",
@@ -1710,7 +1710,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 16,
     "brand_id": 5,
     "product_name": "L40W 體重控制貓主食濕糧",
@@ -1765,7 +1765,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 17,
     "brand_id": 5,
     "product_name": "F32 理想體態成貓專用乾糧",
@@ -1880,7 +1880,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 18,
     "brand_id": 5,
     "product_name": "IN27 室內成貓專用乾糧",
@@ -1985,7 +1985,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 19,
     "brand_id": 5,
     "product_name": "IN+7 室內熟齡貓專用乾糧",
@@ -2110,7 +2110,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 20,
     "brand_id": 5,
     "product_name": "L40 體重控制成貓專用乾糧",
@@ -2215,7 +2215,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 21,
     "brand_id": 5,
     "product_name": "O30 潔牙保健成貓專用乾糧",
@@ -2325,7 +2325,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 22,
     "brand_id": 5,
     "product_name": "HS33 亮毛護膚成貓專用乾糧",
@@ -2430,7 +2430,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 23,
     "brand_id": 5,
     "product_name": "IH34 有效化毛成貓專用乾糧",
@@ -2540,12 +2540,12 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 27,
     "brand_id": 5,
-    "product_name": "MFLC34 貓泌尿道+舒緩緊張專用配方",
+    "product_name": "MFLC34 貓 泌尿道+舒緩緊張專用配方",
     "food_type": "dry",
-    "prescription_type": "泌尿道",
+    "prescription_type": "含有水解酪蛋白（牛奶蛋白）和左旋色氨酸，有助於應對更多環境的挑戰；尿液稀釋不利磷酸銨鎂和草酸鈣結石的生成；低卡路里幫助體重控制，過重是貓下泌尿道疾病的危險因子；幫助溶解磷酸銨鎂結石",
     "original_kcal_value": 356.0,
     "original_kcal_unit": "kcal/100g",
     "can_weight_g": null,
@@ -2559,7 +2559,7 @@
     "completeness_claim": null,
     "source_url": "皇家獸醫推薦營養配方手冊（動物醫院拍攝的照片）；灰分來自皇家官網；水分為推算值：100 減去蛋白質、脂肪、纖維、碳水、灰分",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:39:06",
+    "updated_at": "2026-12-29T10:01:41",
     "is_prescription": true,
     "ingredients": [
       {
@@ -2650,7 +2650,7 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 28,
     "brand_id": 5,
     "product_name": "BC34W 離乳貓與母貓主食濕糧",
@@ -2710,12 +2710,12 @@
     ]
   },
   {
-    "brand_name": "皇家",
+    "brand_name": "法國皇家 Royal Canin",
     "product_id": 31,
     "brand_id": 5,
-    "product_name": "GIM35 貓腸胃道低卡路里控制配方",
+    "product_name": "GIM35 貓 腸胃道低卡路里配方乾糧",
     "food_type": "dry",
-    "prescription_type": "腸胃道",
+    "prescription_type": "低卡路里含量有助於維持理想的體重；高適口性可改善食欲不振的寵物主動進食的慾望；高易消化配方搭配均衡纖維，添加益生元幫助腸道蠕動和消化道健康；本配方有助形成不利於磷酸銨鎂(S)和草酸鈣(O)結石生成的尿液環境",
     "original_kcal_value": 3714.0,
     "original_kcal_unit": "kcal/kg",
     "can_weight_g": null,
@@ -2729,7 +2729,7 @@
     "completeness_claim": null,
     "source_url": "產品包裝（2026-12-26 拍攝）；水分為推算值：100 減去蛋白質、脂肪、纖維、灰分、碳水，其中碳水來自皇家獸醫推薦營養配方手冊",
     "source_checked_date": "2026-12-26",
-    "updated_at": "2026-12-26T15:39:36",
+    "updated_at": "2026-12-29T10:01:41",
     "is_prescription": true,
     "ingredients": [
       {
@@ -2830,7 +2830,7 @@
     ]
   },
   {
-    "brand_name": "迷幻喵",
+    "brand_name": "迷幻喵 MjAMjAM",
     "product_id": 32,
     "brand_id": 9,
     "product_name": "迷幻1號 多汁雞肉+胡蘿蔔+貓草（原廠：Saftiges Huhn an leckeren Möhrchen）",
@@ -2915,7 +2915,7 @@
     ]
   },
   {
-    "brand_name": "迷幻喵",
+    "brand_name": "迷幻喵 MjAMjAM",
     "product_id": 33,
     "brand_id": 9,
     "product_name": "迷幻3號 嫩鴨+幼齒胡蘿蔔（原廠：Zarte Ente & Geflügel an leckeren Möhrchen）",
@@ -3005,7 +3005,7 @@
     ]
   },
   {
-    "brand_name": "迷幻喵",
+    "brand_name": "迷幻喵 MjAMjAM",
     "product_id": 34,
     "brand_id": 9,
     "product_name": "迷幻15號 開胃火雞肉（原廠：Purer Fleischgenuss - Gute Pute Pur）",
@@ -3095,7 +3095,7 @@
     ]
   },
   {
-    "brand_name": "迷幻喵",
+    "brand_name": "迷幻喵 MjAMjAM",
     "product_id": 35,
     "brand_id": 9,
     "product_name": "迷幻16號 營養羊肉（原廠：Purer Fleischgenuss - Köstliches Lamm Pur）",
@@ -3195,7 +3195,7 @@
     ]
   },
   {
-    "brand_name": "葛蕾特",
+    "brand_name": "葛蕾特 GranataPet",
     "product_id": 39,
     "brand_id": 10,
     "product_name": "1號 鴨肉禽肉（原廠：DeliCATessen duck and poultry）",
@@ -3335,7 +3335,7 @@
     ]
   },
   {
-    "brand_name": "葛蕾特",
+    "brand_name": "葛蕾特 GranataPet",
     "product_id": 40,
     "brand_id": 10,
     "product_name": "3號 鮭魚火雞（原廠：DeliCATessen salmon and turkey）",
@@ -3450,7 +3450,7 @@
     ]
   },
   {
-    "brand_name": "葛蕾特",
+    "brand_name": "葛蕾特 GranataPet",
     "product_id": 41,
     "brand_id": 10,
     "product_name": "10號 純雞肉（原廠：DeliCATessen chicken PUR）",
@@ -3570,12 +3570,12 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 50,
     "brand_id": 13,
     "product_name": "貓用k/d 腎臟病護理 海魚",
     "food_type": "dry",
-    "prescription_type": "有助於保護重要的腎臟功能",
+    "prescription_type": "經臨床實證的美味營養，有助於保護重要的腎臟功能，並且促進食慾",
     "original_kcal_value": 4084.0,
     "original_kcal_unit": "kcal/kg",
     "can_weight_g": null,
@@ -3589,7 +3589,7 @@
     "completeness_claim": null,
     "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/291",
     "source_checked_date": "2026-12-27",
-    "updated_at": "2026-12-27T08:07:32",
+    "updated_at": "2026-12-29T10:07:05",
     "is_prescription": true,
     "ingredients": [
       {
@@ -3860,12 +3860,12 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 51,
     "brand_id": 13,
     "product_name": "貓用k/d 雞肉",
     "food_type": "dry",
-    "prescription_type": "有助於保護重要的腎臟功能",
+    "prescription_type": "經臨床實證，營養配方有助於保護重要的腎臟功能，並且促進食慾",
     "original_kcal_value": 4083.0,
     "original_kcal_unit": "kcal/kg",
     "can_weight_g": null,
@@ -3879,7 +3879,7 @@
     "completeness_claim": null,
     "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/194",
     "source_checked_date": "2026-12-27",
-    "updated_at": "2026-12-27T08:07:32",
+    "updated_at": "2026-12-29T10:07:05",
     "is_prescription": true,
     "ingredients": [
       {
@@ -4135,7 +4135,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 52,
     "brand_id": 13,
     "product_name": "貓用 c/d 全效",
@@ -4365,7 +4365,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 53,
     "brand_id": 13,
     "product_name": "貓用 c/d stress紓解緊迫",
@@ -4600,12 +4600,12 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 54,
     "brand_id": 13,
     "product_name": "貓用 GI Biome 健康腸菌叢 紓解緊迫",
     "food_type": "dry",
-    "prescription_type": "幫助管理複雜的腸胃狀況",
+    "prescription_type": "希爾思處方食品貓用 GI Biome健康腸菌叢 紓解緊迫 是美味的營養配方，能幫助管理貓咪壓力和消化不良。高纖維的臨床營養配方，最快 24 小時內幫助規律健康的排便。運用獨創 ActivBiome+益菌纖活+配方科技，可快速活化腸道菌叢，幫助管理複雜的腸胃狀況，並添加有助貓咪舒緩情緒的成分。",
     "original_kcal_value": 3807.0,
     "original_kcal_unit": "kcal/kg",
     "can_weight_g": null,
@@ -4619,7 +4619,7 @@
     "completeness_claim": null,
     "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/191",
     "source_checked_date": "2026-12-27",
-    "updated_at": "2026-12-27T08:07:32",
+    "updated_at": "2026-12-29T10:07:05",
     "is_prescription": true,
     "ingredients": [
       {
@@ -4880,12 +4880,12 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 55,
     "brand_id": 13,
     "product_name": "貓用 m/d",
     "food_type": "dry",
-    "prescription_type": "幫助貓咪減輕體重，並管理血糖",
+    "prescription_type": "臨床實證能幫助貓咪減輕體重，並管理血糖",
     "original_kcal_value": 3983.0,
     "original_kcal_unit": "kcal/kg",
     "can_weight_g": null,
@@ -4899,7 +4899,7 @@
     "completeness_claim": null,
     "source_url": "希爾思台灣官網產品頁（hills.com.tw）；營養由官網乾物比換算成實際含量；灰分為推算值：100 減去其他營養成分；水分：台灣申報值 https://www.petsi17.com/pet-food/200",
     "source_checked_date": "2026-12-27",
-    "updated_at": "2026-12-27T08:07:32",
+    "updated_at": "2026-12-29T10:07:05",
     "is_prescription": true,
     "ingredients": [
       {
@@ -5125,7 +5125,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 56,
     "brand_id": 13,
     "product_name": "貓用 Metabolic體重管理",
@@ -5360,7 +5360,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 58,
     "brand_id": 13,
     "product_name": "成貓 口腔保健 雞肉與糙米特調食譜",
@@ -5575,7 +5575,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 59,
     "brand_id": 13,
     "product_name": "室內成貓 11歲以上 雞肉特調食譜",
@@ -5820,7 +5820,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 60,
     "brand_id": 13,
     "product_name": "室內成貓 7歲以上 雞肉特調食譜",
@@ -6065,7 +6065,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 61,
     "brand_id": 13,
     "product_name": "室內成貓 雞肉特調食譜",
@@ -6310,7 +6310,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 62,
     "brand_id": 13,
     "product_name": "成貓 7歲以上 毛球控制 雞肉特調食譜",
@@ -6540,7 +6540,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 63,
     "brand_id": 13,
     "product_name": "成貓 低卡 雞肉特調食譜",
@@ -6785,7 +6785,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 64,
     "brand_id": 13,
     "product_name": "成貓 完美消化 雞肉、大麥及全燕麥特調食譜",
@@ -7045,7 +7045,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 65,
     "brand_id": 13,
     "product_name": "成貓 完美體重 雞肉特調食譜",
@@ -7290,7 +7290,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 66,
     "brand_id": 13,
     "product_name": "成貓 泌尿道毛球控制 雞肉與米特調食譜",
@@ -7550,7 +7550,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 73,
     "brand_id": 13,
     "product_name": "貓用 c/d 全效 鮪魚燉蔬菜罐頭",
@@ -7785,7 +7785,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 74,
     "brand_id": 13,
     "product_name": "貓用 c/d 全效 雞肉罐頭",
@@ -7995,7 +7995,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 75,
     "brand_id": 13,
     "product_name": "成貓 完美體重主食罐頭 香烤雞肉佐時蔬",
@@ -8235,7 +8235,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 76,
     "brand_id": 13,
     "product_name": "成貓 完美體重 鮭魚燴蔬菜主食罐",
@@ -8485,7 +8485,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 77,
     "brand_id": 13,
     "product_name": "成貓 敏感胃腸與皮膚 雞肉佐蔬菜主食罐",
@@ -8690,7 +8690,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 78,
     "brand_id": 13,
     "product_name": "成貓 泌尿道毛球控制 鮪魚燴蔬菜主食罐",
@@ -8955,7 +8955,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 79,
     "brand_id": 13,
     "product_name": "成貓 泌尿道毛球控制主食罐頭 香嫩雞肉",
@@ -9185,7 +9185,7 @@
     ]
   },
   {
-    "brand_name": "希爾思",
+    "brand_name": "希爾思 Hill's",
     "product_id": 80,
     "brand_id": 13,
     "product_name": "成貓完美消化 雞肉佐蔬菜與米 健康美饌 主食罐",
@@ -9426,6 +9426,471 @@
         "component": "main",
         "sort_order": 44,
         "name_zh": "碳酸鈣"
+      }
+    ]
+  },
+  {
+    "brand_name": "法國皇家 Royal Canin",
+    "product_id": 88,
+    "brand_id": 5,
+    "product_name": "HF26 貓 肝臟配方乾糧",
+    "food_type": "dry",
+    "prescription_type": "高熱量可使進食量減少，並減少腸道負荷；低銅有助於減少其在肝細胞中的積累；本配方有助形成不利於磷酸銨鎂(S)和草酸鈣(O)結石生成的尿液環境；在慢性肝功能不全的情況下，高消化率蛋白可保護肝臟",
+    "original_kcal_value": 413.3,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 413.3,
+    "protein_pct": 26.0,
+    "fat_pct": 22.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 5.0,
+    "ash_pct": 6.1,
+    "ingredients_text": "米、動物脂肪、小麥麩質**、玉米、玉米麩質、植物纖維、水解動物蛋白、大豆分離蛋白**、礦物質、菊苣漿、魚油、大豆油、果寡糖、水解酵母(甘露寡糖的來源)、金盞花｜添加劑：沸石粉、保存劑、抗氧化物",
+    "completeness_claim": null,
+    "source_url": "營養與熱量：皇家客服提供的營養表（2026-12-29）；成分：皇家獸醫推薦營養配方手冊（動物醫院拍攝的照片）；灰分為推算值：100 減去其他營養成分",
+    "source_checked_date": "2026-12-29",
+    "updated_at": "2026-12-29T09:56:55",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "玉米"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "植物纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解動物蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "大豆分離蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "菊苣漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "水解酵母"
+      },
+      {
+        "component": "main",
+        "sort_order": 15,
+        "name_zh": "金盞花"
+      }
+    ]
+  },
+  {
+    "brand_name": "法國皇家 Royal Canin",
+    "product_id": 89,
+    "brand_id": 5,
+    "product_name": "DR25 貓 低過敏配方乾糧",
+    "food_type": "dry",
+    "prescription_type": "含有可以維持消化道平衡及健康的營養素；小分子的水解蛋白，減少食物過敏的發生；配方成份可以幫助皮膚的保護屏障，維持皮膚的健康",
+    "original_kcal_value": 409.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 409.0,
+    "protein_pct": 25.5,
+    "fat_pct": 20.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 3.7,
+    "ash_pct": 6.6,
+    "ingredients_text": "米、水解大豆分離蛋白、動物脂肪、米、蔬菜纖維、礦物質、甜菜漿、水解家禽肝、大豆油、魚油、果寡糖、琉璃苣油、金盞花｜添加劑：沸石粉、抗氧化劑",
+    "completeness_claim": null,
+    "source_url": "營養與熱量：皇家客服提供的營養表（2026-12-29）；成分：皇家獸醫推薦營養配方手冊（動物醫院拍攝的照片）",
+    "source_checked_date": "2026-12-29",
+    "updated_at": "2026-12-29T09:56:55",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水解大豆分離蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "蔬菜纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "甜菜漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解家禽肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "琉璃苣油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "金盞花"
+      }
+    ]
+  },
+  {
+    "brand_name": "法國皇家 Royal Canin",
+    "product_id": 90,
+    "brand_id": 5,
+    "product_name": "MFLD27 貓 泌尿道+低過敏專用配方",
+    "food_type": "dry",
+    "prescription_type": "小分子的水解蛋白，減少食物過敏的發生；尿液稀釋不利磷酸銨鎂和草酸鈣結石的生成；配方成分可以幫助皮膚的保護屏障，維持皮膚的健康；有助於降低磷酸銨鎂和草酸鈣結晶形成的離子濃度",
+    "original_kcal_value": 377.0,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 377.0,
+    "protein_pct": 27.0,
+    "fat_pct": 16.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 5.4,
+    "ash_pct": 8.6,
+    "ingredients_text": "稻米粉、水解分離大豆蛋白、動物脂肪、植物纖維、米、礦物質、水解禽肝、菊苣漿、大豆油、魚油、果寡糖、琉璃苣油、金盞花｜添加劑：沸石粉、硫酸氫鈉(尿液酸化物質)、抗氧化劑",
+    "completeness_claim": null,
+    "source_url": "營養與熱量：皇家客服提供的營養表（2026-12-29）；成分：皇家獸醫推薦營養配方手冊（動物醫院拍攝的照片）",
+    "source_checked_date": "2026-12-29",
+    "updated_at": "2026-12-29T09:56:55",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "稻米粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "水解大豆分離蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "植物纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解家禽肝"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "菊苣漿"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "琉璃苣油"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "金盞花"
+      }
+    ]
+  },
+  {
+    "brand_name": "法國皇家 Royal Canin",
+    "product_id": 91,
+    "brand_id": 5,
+    "product_name": "UMC34 貓 泌尿道低卡路里配方乾糧",
+    "food_type": "dry",
+    "prescription_type": "酸化尿液溶解磷酸銨鎂結石；尿液稀釋並增加尿量，不利磷酸銨鎂和草酸鈣結石的生成；低卡路里幫助體重控制；有助於降低磷酸銨鎂和草酸鈣結晶形成的離子濃度",
+    "original_kcal_value": 351.6,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 351.6,
+    "protein_pct": 34.0,
+    "fat_pct": 11.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 7.1,
+    "ash_pct": 8.6,
+    "ingredients_text": "米、脫水禽肉蛋白、小麥麩質**、玉米粉、植物纖維、玉米麩質、水解動物蛋白、礦物質、動物脂肪、魚油、大豆油、果寡醣、金盞花、小麥粉｜添加劑：保存劑、抗氧化物",
+    "completeness_claim": null,
+    "source_url": "營養與熱量：皇家客服提供的營養表（2026-12-29）；成分：皇家獸醫推薦營養配方手冊（動物醫院拍攝的照片）",
+    "source_checked_date": "2026-12-29",
+    "updated_at": "2026-12-29T09:56:55",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "脫水禽肉蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "玉米粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "植物纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "水解動物蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "金盞花"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "小麥粉"
+      }
+    ]
+  },
+  {
+    "brand_name": "法國皇家 Royal Canin",
+    "product_id": 92,
+    "brand_id": 5,
+    "product_name": "LP34 貓 泌尿道配方乾糧",
+    "food_type": "dry",
+    "prescription_type": "減少鎂含量以幫助降低磷酸銨鎂結石形成的風險；尿液稀釋並增加尿量，不利磷酸銨鎂和草酸鈣結石的生成；酸化尿液溶解磷酸銨鎂結石；有助於降低磷酸銨鎂和草酸鈣結晶形成的離子濃度",
+    "original_kcal_value": 387.2,
+    "original_kcal_unit": "kcal/100g",
+    "can_weight_g": null,
+    "kcal_per_100g": 387.2,
+    "protein_pct": 34.5,
+    "fat_pct": 15.0,
+    "moisture_pct": 5.5,
+    "fiber_pct": 2.9,
+    "ash_pct": 8.91,
+    "ingredients_text": "米、小麥麩質**、脫水禽肉蛋白、玉米粉、動物脂肪、水解動物蛋白、玉米麩質、礦物質、植物纖維、魚油、大豆油、果寡醣、金盞花、小麥粉｜添加劑：保存劑、抗氧化物",
+    "completeness_claim": null,
+    "source_url": "營養與熱量：皇家客服提供的營養表（2026-12-29）；成分：皇家獸醫推薦營養配方手冊（動物醫院拍攝的照片）",
+    "source_checked_date": "2026-12-29",
+    "updated_at": "2026-12-29T09:56:55",
+    "is_prescription": true,
+    "ingredients": [
+      {
+        "component": "main",
+        "sort_order": 1,
+        "name_zh": "米"
+      },
+      {
+        "component": "main",
+        "sort_order": 2,
+        "name_zh": "小麥麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 3,
+        "name_zh": "脫水禽肉蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 4,
+        "name_zh": "玉米粉"
+      },
+      {
+        "component": "main",
+        "sort_order": 5,
+        "name_zh": "動物脂肪"
+      },
+      {
+        "component": "main",
+        "sort_order": 6,
+        "name_zh": "水解動物蛋白"
+      },
+      {
+        "component": "main",
+        "sort_order": 7,
+        "name_zh": "玉米麩質"
+      },
+      {
+        "component": "main",
+        "sort_order": 8,
+        "name_zh": "礦物質"
+      },
+      {
+        "component": "main",
+        "sort_order": 9,
+        "name_zh": "植物纖維"
+      },
+      {
+        "component": "main",
+        "sort_order": 10,
+        "name_zh": "魚油"
+      },
+      {
+        "component": "main",
+        "sort_order": 11,
+        "name_zh": "大豆油"
+      },
+      {
+        "component": "main",
+        "sort_order": 12,
+        "name_zh": "果寡糖"
+      },
+      {
+        "component": "main",
+        "sort_order": 13,
+        "name_zh": "金盞花"
+      },
+      {
+        "component": "main",
+        "sort_order": 14,
+        "name_zh": "小麥粉"
       }
     ]
   }

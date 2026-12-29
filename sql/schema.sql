@@ -36,7 +36,7 @@ CREATE TABLE products (
     brand_id            INT UNSIGNED NOT NULL,
     product_name        VARCHAR(150) NOT NULL,
     food_type           ENUM('dry', 'wet') NOT NULL,
-    prescription_type   VARCHAR(30) NULL,
+    prescription_type   VARCHAR(200) NULL,
 
     -- 2. 熱量：照抄原始標示，每 100 克熱量由 MySQL 換算
     original_kcal_value DECIMAL(8,2) NOT NULL,
