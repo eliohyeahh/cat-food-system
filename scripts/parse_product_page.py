@@ -1,4 +1,4 @@
-"""從本機影本找出 1 種口味的營養數字，印出來核對。"""
+"""從本機影本找出 4 種口味的營養數字，印出來核對。"""
 
 import re
 from pathlib import Path
@@ -7,7 +7,14 @@ from bs4 import BeautifulSoup
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 PAGE_FILE = PROJECT_DIR / "data" / "raw" / "ladyflavor_gravy_meal.html"
-FLAVOR_HEADING = "綜合海陸配方"
+
+# 要抓的口味，文字要和官網的小標題一樣
+FLAVOR_HEADINGS = [
+    "雞肉莓果配方",
+    "綜合海陸配方",
+    "綜合蝦貝配方",
+    "四種魚白肉配方",
+]
 
 # 欄位名稱和 products 表相同；半形括號 ( ) 圈住的就是要拿的數字
 NUTRITION_PATTERNS = {
@@ -43,13 +50,25 @@ def parse_nutrition(nutrition_text):
     return nutrition
 
 
-# 動作：照順序執行，把結果印出來
+# 動作：找出一種口味的營養數字，印出來
+# 輸入：HTML 文字、口味標題（main 一次給一個）
+# 輸出：無（印在終端機）
+def show_flavor(html, flavor_heading):
+    nutrition_text = find_nutrition_text(html, flavor_heading)
+    nutrition = parse_nutrition(nutrition_text)
+    print()
+    print(flavor_heading)
+    for column_name, value in nutrition.items():
+        print(f"{column_name}: {value}")
+
+
+# 動作：打開影本，4 種口味一個一個輪流做
 def main():
     html = PAGE_FILE.read_text(encoding="utf-8")
-    nutrition_text = find_nutrition_text(html, FLAVOR_HEADING)
-    print(FLAVOR_HEADING)
-    for column_name, value in parse_nutrition(nutrition_text).items():
-        print(f"{column_name}: {value}")
+    for flavor_heading in FLAVOR_HEADINGS:
+        show_flavor(html, flavor_heading)
+    print()
+    print(f"完成：{len(FLAVOR_HEADINGS)} 種口味")
 
 
 if __name__ == "__main__":
