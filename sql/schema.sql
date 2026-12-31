@@ -38,7 +38,7 @@ CREATE TABLE products (
     food_type           ENUM('dry', 'wet') NOT NULL,
     prescription_type   VARCHAR(200) NULL,
 
-    -- 2. 熱量：照抄原始標示，每 100 克熱量由 MySQL 換算
+    -- 2. 熱量：照抄原始標示，每 100 克熱量由 MySQL 換算；包裝沒標、用公式推算的要標記
     original_kcal_value DECIMAL(8,2) NOT NULL,
     original_kcal_unit  ENUM('kcal/100g', 'kcal/kg', 'kcal/can') NOT NULL,
     can_weight_g        DECIMAL(6,1) NULL,
@@ -49,6 +49,7 @@ CREATE TABLE products (
             WHEN 'kcal/can'  THEN original_kcal_value / can_weight_g * 100
         END
     ) STORED,
+    kcal_is_estimated   BOOLEAN NOT NULL DEFAULT FALSE,
 
     -- 3. 營養成分（%）：纖維、灰分沒標示就留空，不填 0
     protein_pct         DECIMAL(5,2) NOT NULL,
@@ -57,10 +58,11 @@ CREATE TABLE products (
     fiber_pct           DECIMAL(5,2) NULL,
     ash_pct             DECIMAL(5,2) NULL,
 
-    -- 4. 原文與出處
+    -- 4. 原文與出處：source_url 只放產品網址，文字說明放 source_note
     ingredients_text    TEXT NOT NULL,
     completeness_claim  VARCHAR(200) NULL,
-    source_url          VARCHAR(500) NOT NULL,
+    source_url          VARCHAR(500) NULL,
+    source_note         VARCHAR(500) NULL,
     source_checked_date DATE NOT NULL,
     updated_at          TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
                         ON UPDATE CURRENT_TIMESTAMP,

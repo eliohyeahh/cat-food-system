@@ -80,9 +80,9 @@ def build_export_data(connection):
     products = fetch_products(connection)
     for product in products:
         product["is_prescription"] = product["prescription_type"] is not None
+        product["kcal_is_estimated"] = bool(product["kcal_is_estimated"])
         product["ingredients"] = fetch_ingredients(connection, product["product_id"])
     return products
-
 
 # 動作：把產品清單寫成 products.json
 # 輸入：產品清單（來自 build_export_data）
