@@ -1,0 +1,338 @@
+[
+  {
+    "name_zh": "乙氧基喹",
+    "ingredient_id": 738,
+    "risk_level": "red",
+    "reason": "歐盟不核准用在動物飼料",
+    "legal_basis": "歐盟第 2022/1375 號規定",
+    "description": "一種防止油脂變質的抗氧化劑。歐盟因為安全資料不足，不核准用在動物飼料；依照台灣和美國法規可以限量使用。有疑慮請詢問獸醫師。",
+    "ingestion_effects": "歐盟食品安全局表示，目前資料無法確定貓吃多少是安全的。",
+    "source_url": "https://eur-lex.europa.eu/eli/reg_impl/2022/1375/oj/eng",
+    "match_words": [
+      {
+        "alias_name": "乙氧基喹",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "衣索金",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "Ethoxyquin",
+        "match_mode": "contains"
+      }
+    ]
+  },
+  {
+    "name_zh": "二氧化鈦",
+    "ingredient_id": 739,
+    "risk_level": "red",
+    "reason": "歐盟不核准用在動物飼料",
+    "legal_basis": "歐盟第 2021/2090 號規定",
+    "description": "含二氧化鈦（白色色素）。歐盟因為無法排除安全疑慮，不核准用在動物飼料；依照美國法規仍可使用。有疑慮請詢問獸醫師。",
+    "ingestion_effects": "歐盟食品安全局表示，無法排除傷害 DNA 的疑慮。",
+    "source_url": "https://www.efsa.europa.eu/en/news/titanium-dioxide-no-longer-considered-safe-feed-additive",
+    "match_words": [
+      {
+        "alias_name": "二氧化鈦",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "Titanium Dioxide",
+        "match_mode": "contains"
+      }
+    ]
+  },
+  {
+    "name_zh": "肉及相關產品",
+    "ingredient_id": 69,
+    "risk_level": "gray",
+    "reason": "沒有標明動物種類",
+    "legal_basis": "歐盟第 767/2009 號規定第 17 條",
+    "description": "依照歐盟第 767/2009 號規定，寵物食品可使用「肉及相關產品」統稱肉類原料，因此包裝上看不出是哪種動物。如果貓咪對特定肉類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種動物，所以無法判斷有沒有貓咪會過敏的肉類。",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2009/767/oj/eng",
+    "match_words": [
+      {
+        "alias_name": "肉及相關產品",
+        "match_mode": "exact"
+      },
+      {
+        "alias_name": "Meat and Animal Derivatives",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "奶類及相關產品",
+    "ingredient_id": 72,
+    "risk_level": "gray",
+    "reason": "沒有標明奶的種類",
+    "legal_basis": "歐盟第 767/2009 號規定第 17 條",
+    "description": "如果貓咪對奶類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種奶，所以無法判斷有沒有貓咪會過敏的奶類。",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2009/767/oj/eng",
+    "match_words": [
+      {
+        "alias_name": "奶類及相關產品",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "魚及魚肉相關產品",
+    "ingredient_id": 76,
+    "risk_level": "gray",
+    "reason": "沒有標明魚的種類",
+    "legal_basis": "歐盟第 767/2009 號規定第 17 條",
+    "description": "如果貓咪對魚過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種魚，所以無法判斷有沒有貓咪會過敏的魚。",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2009/767/oj/eng",
+    "match_words": [
+      {
+        "alias_name": "魚及魚肉相關產品",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "動物脂肪",
+    "ingredient_id": 83,
+    "risk_level": "gray",
+    "reason": "沒有標明動物種類",
+    "legal_basis": null,
+    "description": "如果貓咪對特定肉類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種動物，所以無法判斷有沒有貓咪會過敏的肉類。",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2009/767/oj/eng",
+    "match_words": [
+      {
+        "alias_name": "動物脂肪",
+        "match_mode": "exact"
+      },
+      {
+        "alias_name": "Animal Fat",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "水解動物蛋白",
+    "ingredient_id": 85,
+    "risk_level": "gray",
+    "reason": "沒有標明動物種類",
+    "legal_basis": null,
+    "description": "如果貓咪對特定肉類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種動物，所以無法判斷有沒有貓咪會過敏的肉類。",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2009/767/oj/eng",
+    "match_words": [
+      {
+        "alias_name": "水解動物蛋白",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "禽肉",
+    "ingredient_id": 189,
+    "risk_level": "gray",
+    "reason": "沒有標明動物種類",
+    "legal_basis": null,
+    "description": "如果貓咪對特定肉類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種動物，所以無法判斷有沒有貓咪會過敏的肉類。",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2009/767/oj/eng",
+    "match_words": [
+      {
+        "alias_name": "禽肉",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "瓜爾豆膠",
+    "ingredient_id": 613,
+    "risk_level": "gray",
+    "reason": "增稠劑",
+    "legal_basis": null,
+    "description": "從瓜爾豆取得的增稠劑。依照歐盟和美國法規可以使用；歐盟食品安全局評估，在一定用量以內對貓安全。",
+    "ingestion_effects": "歐盟食品安全局評估，在一定用量以內對貓安全。",
+    "source_url": "https://doi.org/10.2903/j.efsa.2026.10241",
+    "match_words": [
+      {
+        "alias_name": "瓜爾豆膠",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "瓜爾膠",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "Guar Gum",
+        "match_mode": "contains"
+      }
+    ]
+  },
+  {
+    "name_zh": "卡拉膠",
+    "ingredient_id": 740,
+    "risk_level": "gray",
+    "reason": "增稠劑",
+    "legal_basis": null,
+    "description": "從海藻取得的增稠劑。依照歐盟和美國法規可以使用；歐盟食品安全局表示，精製卡拉膠的資料不足，還無法下結論。",
+    "ingestion_effects": "精製卡拉膠對貓的影響，目前資料不足，還無法下結論。",
+    "source_url": "https://doi.org/10.2903/j.efsa.2022.7285",
+    "match_words": [
+      {
+        "alias_name": "卡拉膠",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "鹿角菜膠",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "Carrageenan",
+        "match_mode": "contains"
+      }
+    ]
+  },
+  {
+    "name_zh": "BHA",
+    "ingredient_id": 741,
+    "risk_level": "gray",
+    "reason": "抗氧化劑",
+    "legal_basis": "歐盟第 2022/654 號規定",
+    "description": "一種防止油脂變質的抗氧化劑。依照台灣、歐盟和美國法規可以限量使用；歐盟食品安全局評估，在限量以內對貓安全。",
+    "ingestion_effects": "歐盟食品安全局評估，在限量以內對貓安全。",
+    "source_url": "https://doi.org/10.2903/j.efsa.2021.6714",
+    "match_words": [
+      {
+        "alias_name": "BHA",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "Butylated Hydroxyanisole",
+        "match_mode": "contains"
+      }
+    ]
+  },
+  {
+    "name_zh": "BHT",
+    "ingredient_id": 742,
+    "risk_level": "gray",
+    "reason": "抗氧化劑",
+    "legal_basis": null,
+    "description": "一種防止油脂變質的抗氧化劑。依照台灣和美國法規可以限量使用；歐盟食品安全局表示沒有貓的資料，還無法下結論。",
+    "ingestion_effects": "歐盟食品安全局表示沒有貓的資料，還無法下結論。",
+    "source_url": "https://doi.org/10.2903/j.efsa.2022.7286",
+    "match_words": [
+      {
+        "alias_name": "BHT",
+        "match_mode": "contains"
+      },
+      {
+        "alias_name": "Butylated Hydroxytoluene",
+        "match_mode": "contains"
+      }
+    ]
+  },
+  {
+    "name_zh": "抗氧化物",
+    "ingredient_id": 743,
+    "risk_level": "gray",
+    "reason": "沒有標明種類",
+    "legal_basis": null,
+    "description": "防止油脂變質的添加物。包裝沒有標明是哪一種，想知道可以詢問廠商。",
+    "ingestion_effects": "沒有標明是哪一種，所以無法判斷對貓的影響。",
+    "source_url": "https://www.animal.taichung.gov.tw/media/1265540/寵物食品病原微生物與有害健康物質種類及安全容許量標準.pdf",
+    "match_words": [
+      {
+        "alias_name": "抗氧化物",
+        "match_mode": "exact"
+      },
+      {
+        "alias_name": "抗氧化劑",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "肉粉",
+    "ingredient_id": 744,
+    "risk_level": "gray",
+    "reason": "沒有標明動物種類",
+    "legal_basis": "AAFCO 原料定義",
+    "description": "如果貓咪對特定肉類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種動物，所以無法判斷有沒有貓咪會過敏的肉類。",
+    "source_url": "https://www.aafco.org/wp-content/uploads/2026/01/2025_OP_Chapter_6_enc.pdf",
+    "match_words": [
+      {
+        "alias_name": "肉粉",
+        "match_mode": "exact"
+      },
+      {
+        "alias_name": "Meat Meal",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "肉骨粉",
+    "ingredient_id": 745,
+    "risk_level": "gray",
+    "reason": "沒有標明動物種類",
+    "legal_basis": "AAFCO 原料定義",
+    "description": "如果貓咪對特定肉類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種動物，所以無法判斷有沒有貓咪會過敏的肉類。",
+    "source_url": "https://www.aafco.org/wp-content/uploads/2026/01/2025_OP_Chapter_6_enc.pdf",
+    "match_words": [
+      {
+        "alias_name": "肉骨粉",
+        "match_mode": "exact"
+      },
+      {
+        "alias_name": "Meat and Bone Meal",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "肉類副產品",
+    "ingredient_id": 746,
+    "risk_level": "gray",
+    "reason": "沒有標明動物種類",
+    "legal_basis": "AAFCO 原料定義",
+    "description": "如果貓咪對特定肉類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種動物，所以無法判斷有沒有貓咪會過敏的肉類。",
+    "source_url": "https://www.aafco.org/wp-content/uploads/2026/01/2025_OP_Chapter_6_enc.pdf",
+    "match_words": [
+      {
+        "alias_name": "肉類副產品",
+        "match_mode": "exact"
+      },
+      {
+        "alias_name": "Meat By-Products",
+        "match_mode": "exact"
+      }
+    ]
+  },
+  {
+    "name_zh": "動物副產品",
+    "ingredient_id": 747,
+    "risk_level": "gray",
+    "reason": "沒有標明動物種類",
+    "legal_basis": "AAFCO 原料定義",
+    "description": "如果貓咪對特定肉類過敏，建議先詢問廠商或獸醫師。",
+    "ingestion_effects": "看不出是哪種動物，所以無法判斷有沒有貓咪會過敏的肉類。",
+    "source_url": "https://www.aafco.org/wp-content/uploads/2026/01/2025_OP_Chapter_6_enc.pdf",
+    "match_words": [
+      {
+        "alias_name": "動物副產品",
+        "match_mode": "exact"
+      },
+      {
+        "alias_name": "Animal By-Products",
+        "match_mode": "exact"
+      }
+    ]
+  }
+]
