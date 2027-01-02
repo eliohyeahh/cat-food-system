@@ -5,22 +5,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>貓咪混糧小幫手</title>
+    <link rel="icon" href="images/home-cat.webp">
+    <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 
 <body>
-    <!-- 有 id 的地方，都是留給 app.js 填資料的空格 -->
-    <h1 id="product-name">資料讀取中…</h1>
+    <main>
+        <!-- 畫面一：首頁 -->
+        <section id="home-screen">
+            <img class="home-cat" src="images/home-cat.webp" alt="">
+            <h1>今天，牠該吃多少？</h1>
+            <p>算出乾糧和罐頭的每日份量，也幫你看成分。</p>
+            <button id="start-button" class="main-button">開始計算</button>
+        </section>
 
-    <h2>營養標示</h2>
-    <ul id="nutrition-list"></ul>
+        <!-- 畫面二：問答頁。每一題共用這個畫面，內容由 JavaScript 換掉 -->
+        <section id="question-screen" hidden>
+            <div class="progress">
+                <div id="progress-bar"></div>
+            </div>
+            <h1 id="question-title"></h1>
+            <p id="question-hint"></p>
+            <div id="question-content"></div>
+            <p id="question-error" role="alert"></p>
+            <div class="button-row">
+                <button id="back-button">上一步</button>
+                <button id="skip-button">略過</button>
+                <button id="next-button" class="main-button">下一步</button>
+            </div>
+        </section>
 
-    <h2>罐頭成分</h2>
-    <ol id="main-ingredients"></ol>
+        <!-- 畫面三：結果頁，份量、提醒和燈號由 result.js 畫出來 -->
+        <section id="result-screen" hidden>
+            <h1 id="daily-kcal"></h1>
+            <div id="result-content"></div>
+            <button id="result-back-button">上一步</button>
+        </section>
 
-    <h2>營養粉成分</h2>
-    <ol id="supplement-ingredients"></ol>
+        <footer>結果僅供參考，不能取代獸醫師的診斷。</footer>
+    </main>
 
-    <script src="js/app.js"></script>
+    <!-- 由上往下執行：先有題目和公式，最後才是控制畫面的 app.js -->
+    <script src="js/questions.js?v=6"></script>
+    <script src="js/calorie.js?v=6"></script>
+    <script src="js/checker.js?v=6"></script>
+    <script src="js/screens.js?v=6"></script>
+    <script src="js/result.js?v=6"></script>
+    <script src="js/app.js?v=6"></script>
 </body>
 
 </html>

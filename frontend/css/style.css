@@ -1,0 +1,302 @@
+/* 全站的顏色都在這裡，之後想換風格，先改這幾行 */
+:root {
+    --page: #FBF4E8;        /* 米色：背景 */
+    --card: #FFFBF4;        /* 更淺的米色：卡片 */
+    --line: #E3CDB2;        /* 淺棕：框線 */
+    --light-brown: #F0DEC6; /* 淺棕：選到的卡片 */
+    --brown: #8F6442;       /* 棕色：主要按鈕 */
+    --text: #4A3728;        /* 深棕：文字 */
+    --soft-text: #7A604A;   /* 較淺的棕：說明文字 */
+    --error: #B3402E;       /* 紅棕：填錯時的提示 */
+    --red-light: #C8452F;   /* 燈號：紅 */
+    --yellow-light: #E0A100; /* 燈號：黃 */
+    --green-light: #5E9A4B; /* 燈號：綠 */
+    --gray-light: #A79B8E;  /* 灰色說明 */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* hidden 的畫面一定要藏起來 */
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
+    font-family: "PingFang TC", "Noto Sans TC", sans-serif;
+    line-height: 1.6;
+}
+
+/* 手機優先：最寬 480，電腦上會置中 */
+main {
+    max-width: 480px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+    line-height: 1.35;
+}
+
+p {
+    margin: 0 0 20px;
+    color: var(--soft-text);
+}
+
+footer {
+    margin-top: auto;
+    padding-top: 32px;
+    font-size: 13px;
+    text-align: center;
+    color: var(--soft-text);
+}
+
+/* 首頁 */
+#home-screen {
+    padding-top: 32px;
+    text-align: center;
+}
+
+.home-cat {
+    width: 240px;
+    max-width: 80%;
+}
+
+/* 按鈕和輸入框 */
+button,
+input,
+select {
+    min-height: 48px;
+    padding: 10px 18px;
+    border: 1.5px solid var(--line);
+    border-radius: 16px;
+    background: var(--card);
+    color: var(--text);
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--brown);
+    outline-offset: 2px;
+}
+
+.main-button {
+    border-color: var(--brown);
+    background: var(--brown);
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+#home-screen .main-button {
+    width: 100%;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.button-row button {
+    flex: 1;
+}
+
+/* 進度條 */
+.progress {
+    height: 6px;
+    margin-bottom: 24px;
+    border-radius: 3px;
+    background: var(--light-brown);
+}
+
+#progress-bar {
+    width: 0;
+    height: 100%;
+    border-radius: 3px;
+    background: var(--brown);
+}
+
+/* 選項 */
+.option-list {
+    display: grid;
+    gap: 10px;
+}
+
+.option-list button {
+    text-align: left;
+}
+
+.selected {
+    border-color: var(--brown);
+    background: var(--light-brown);
+    font-weight: 600;
+}
+
+/* 體態圖：一排三張 */
+.body-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.body-grid button {
+    padding: 8px 4px;
+    line-height: 1.4;
+}
+
+.body-grid img {
+    display: block;
+    width: 100%;
+}
+
+/* 數字題和比例題 */
+.number-input,
+.search-input {
+    width: 100%;
+    font-size: 18px;
+}
+
+.ratio-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+/* 產品清單太長時，只有清單自己捲動 */
+.product-list {
+    max-height: 46vh;
+    margin-top: 12px;
+    padding: 4px;
+    overflow-y: auto;
+}
+
+.product-list h2 {
+    margin: 12px 0 0;
+    font-size: 15px;
+    color: var(--soft-text);
+}
+
+#question-error {
+    min-height: 26px;
+    margin: 10px 0 0;
+    color: var(--error);
+}
+
+/* 結果頁的卡片 */
+.card {
+    margin: 12px 0;
+    padding: 16px 18px;
+    border: 1.5px solid var(--line);
+    border-radius: 16px;
+    background: var(--card);
+}
+
+.card h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.portion-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 6px 0;
+}
+
+.portion-row strong {
+    flex-shrink: 0;
+}
+
+/* 結果頁的每一行說明 */
+.note {
+    position: relative;
+    margin: 0;
+    padding: 8px 0;
+    color: var(--text);
+}
+
+.note summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.note summary::-webkit-details-marker {
+    display: none;
+}
+
+.note summary:focus-visible {
+    outline: 3px solid var(--brown);
+    outline-offset: 2px;
+}
+
+.note summary + p {
+    margin: 6px 0 0;
+    font-size: 15px;
+}
+
+.help-mark {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--light-brown);
+    font-size: 14px;
+    line-height: 26px;
+    text-align: center;
+}
+
+/* 燈號的圓點 */
+.red,
+.yellow,
+.green,
+.gray {
+    padding-left: 24px;
+}
+
+.red::before,
+.yellow::before,
+.green::before,
+.gray::before {
+    content: "";
+    position: absolute;
+    top: 14px;
+    left: 0;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--gray-light);
+}
+
+.red::before { background: var(--red-light); }
+.yellow::before { background: var(--yellow-light); }
+.green::before { background: var(--green-light); }
+
+.checked-date {
+    margin: 8px 0 0;
+    font-size: 13px;
+}
